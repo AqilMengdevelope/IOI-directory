@@ -1,6 +1,104 @@
 {
  "updates": [
   {
+   "version": 1232,
+   "previousVersion": 1228,
+   "releaseDate": "2026-12-02T17:46:00+08:00",
+   "detectedAt": "2026-12-03T21:17:22.394Z",
+   "changes": [
+    {
+     "type": "new",
+     "name": "Chow Tai Fook",
+     "unitNumber": "G-223",
+     "floor": "G",
+     "unitId": "ioi-g-g-223"
+    },
+    {
+     "type": "new",
+     "name": "Lukfook Jewellery",
+     "unitNumber": "G-226A",
+     "floor": "G",
+     "unitId": "ioi-g-g-226a"
+    },
+    {
+     "type": "new",
+     "name": "Seoul Garden",
+     "unitNumber": "LG-79A",
+     "floor": "LG",
+     "unitId": "ioi-lg-lg-79a"
+    },
+    {
+     "type": "opened",
+     "name": "Oakley",
+     "unitNumber": "G224-2",
+     "floor": "G",
+     "unitId": "ioi-g-g224-2"
+    },
+    {
+     "type": "coming-soon",
+     "name": "Heeroway",
+     "unitNumber": "LG-C13-K",
+     "floor": "LG",
+     "unitId": "ioi-lg-lg-c13-k"
+    },
+    {
+     "type": "coming-soon",
+     "name": "OFF-WHITE",
+     "unitNumber": "G-229B",
+     "floor": "G",
+     "unitId": "ioi-g-g-229b"
+    },
+    {
+     "type": "renamed",
+     "name": "Barbeque Nation",
+     "unitNumber": "GE-3A",
+     "floor": "G",
+     "unitId": "ioi-g-ge-3a",
+     "previousName": "Barbeque Nation (Edited)"
+    },
+    {
+     "type": "renamed",
+     "name": "Dan John",
+     "unitNumber": "G-224",
+     "floor": "G",
+     "unitId": "ioi-g-g-224",
+     "previousName": "Chow Tai Fook"
+    },
+    {
+     "type": "moved",
+     "name": "10gram",
+     "unitNumber": "LG-78F",
+     "floor": "LG",
+     "unitId": "ioi-lg-lg-78f",
+     "previousUnitNumber": "LG-79A"
+    },
+    {
+     "type": "moved",
+     "name": "Braun Buffel",
+     "unitNumber": "G-228",
+     "floor": "G",
+     "unitId": "ioi-g-g-228",
+     "previousUnitNumber": "G-229B"
+    },
+    {
+     "type": "moved",
+     "name": "Dan John",
+     "unitNumber": "G-224",
+     "floor": "G",
+     "unitId": "ioi-g-g-224",
+     "previousUnitNumber": "G-223"
+    },
+    {
+     "type": "moved",
+     "name": "Oakley",
+     "unitNumber": "G224-2",
+     "floor": "G",
+     "unitId": "ioi-g-g224-2",
+     "previousUnitNumber": "G-224"
+    }
+   ]
+  },
+  {
    "version": 1228,
    "previousVersion": 1227,
    "releaseDate": "2026-11-23T15:50:00+08:00",

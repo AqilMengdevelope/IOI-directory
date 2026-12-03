@@ -1,6 +1,6 @@
 {
- "version": 1228,
- "releaseDate": "2026-11-23T15:50:00+08:00",
+ "version": 1232,
+ "releaseDate": "2026-12-02T17:46:00+08:00",
  "hours": {
   "sunday": {
    "from": "10:00",
@@ -155,24 +155,6 @@
     {
      "floor": "LG",
      "unitId": "ioi-lg-lg-256c"
-    }
-   ]
-  },
-  {
-   "id": "6acc912453510529d62ecff7",
-   "title": "COLLECT, EARN & SAVE AT CHJ JEWELLERY",
-   "description": "Purchase 2 Lucky Charms (RM99) or 1 Lucky Gold Bead (RM88) and enjoy 2X Points plus a RM100 Discount E-Voucher from CHJ Jewellery IOI City Mall.\n\nA sparkling rewards you won't want to miss!",
-   "startsAt": null,
-   "endsAt": "2026-11-30T15:48:00+08:00",
-   "image": {
-    "src": "/ioi/whats-on/8fb7e5ad-8d31-4e55-9d85-11f0b448ac59.png",
-    "w": 630,
-    "h": 630
-   },
-   "shops": [
-    {
-     "floor": "G",
-     "unitId": "ioi-g-chj-jewellery"
     }
    ]
   },
