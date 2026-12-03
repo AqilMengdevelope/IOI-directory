@@ -1311,17 +1311,25 @@
   "accent": null,
   "primary": "#a10c1f"
  },
+ "ioi-g-g-224": {
+  "accent": null,
+  "primary": "#000000"
+ },
  "ioi-g-g-226": {
   "accent": null,
   "primary": "#030303"
  },
+ "ioi-g-g-226a": {
+  "accent": null,
+  "primary": "#926d6e"
+ },
+ "ioi-g-g-228": {
+  "accent": null,
+  "primary": "#313131"
+ },
  "ioi-g-g-229a": {
   "accent": null,
   "primary": "#b5b5b5"
- },
- "ioi-g-g-229b": {
-  "accent": null,
-  "primary": "#313131"
  },
  "ioi-g-g-229c": {
   "accent": null,
@@ -2443,9 +2451,13 @@
   "accent": null,
   "primary": "#553728"
  },
- "ioi-lg-lg-79a": {
+ "ioi-lg-lg-78f": {
   "accent": null,
   "primary": "#cbcbcb"
+ },
+ "ioi-lg-lg-79a": {
+  "accent": "#2a3262",
+  "primary": "#e88153"
  },
  "ioi-lg-lg-79b": {
   "accent": "#b2282c",
