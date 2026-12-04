@@ -1,6 +1,28 @@
 {
  "updates": [
   {
+   "version": 1235,
+   "previousVersion": 1232,
+   "releaseDate": "2026-12-03T15:33:00+08:00",
+   "detectedAt": "2026-12-04T10:53:17.852Z",
+   "changes": [
+    {
+     "type": "coming-soon",
+     "name": "Gong Cha",
+     "unitNumber": "LG-K8",
+     "floor": "LG",
+     "unitId": "ioi-lg-lg-k8"
+    },
+    {
+     "type": "closed",
+     "name": "Istanoodle",
+     "unitNumber": "LG-73",
+     "floor": "LG",
+     "unitId": null
+    }
+   ]
+  },
+  {
    "version": 1232,
    "previousVersion": 1228,
    "releaseDate": "2026-12-02T17:46:00+08:00",
