@@ -2423,10 +2423,6 @@
   "accent": "#00ac4f",
   "primary": "#0096db"
  },
- "ioi-lg-lg-73": {
-  "accent": "#d4c584",
-  "primary": "#e9e5c7"
- },
  "ioi-lg-lg-74a": {
   "accent": null,
   "primary": "#231a17"
@@ -2716,8 +2712,8 @@
   "primary": "#3a3938"
  },
  "ioi-lg-lg-k8": {
-  "accent": "#7ec240",
-  "primary": "#f88420"
+  "accent": null,
+  "primary": "#231a17"
  },
  "ioi-lg-lg-k9": {
   "accent": null,
