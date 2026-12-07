@@ -49,6 +49,14 @@ const paths = {
   ),
   chevron: <path d="m6 9 6 6 6-6" />,
   chevronRight: <path d="M9 6l6 6-6 6" />,
+  bolt: <path d="M13 3 4 14h7l-1 7 9-11h-7l1-7Z" />,
+  locate: (
+    <>
+      <circle cx="12" cy="12" r="3" />
+      <circle cx="12" cy="12" r="8" />
+      <path d="M12 2v2M12 20v2M2 12h2M20 12h2" />
+    </>
+  ),
   chatbot: (
     <>
       <path d="M18 4a3 3 0 0 1 3 3v8a3 3 0 0 1 -3 3h-5l-5 3v-3h-2a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12" />

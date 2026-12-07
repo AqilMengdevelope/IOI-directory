@@ -11,6 +11,8 @@ interface TenantPanelProps {
   space: DirectorySpace;
   onClose: () => void;
   onWalkTo: (unitId: string) => void;
+  /** Skip the walk and appear at the shop's door. */
+  onFastTravel: (unitId: string) => void;
 }
 
 /** Google Maps search for this shop inside the mall: where its public reviews live. */
@@ -27,7 +29,7 @@ function displayHost(url: string): string {
   }
 }
 
-export function TenantPanel({ space, onClose, onWalkTo }: TenantPanelProps) {
+export function TenantPanel({ space, onClose, onWalkTo, onFastTravel }: TenantPanelProps) {
   const [photoFailed, setPhotoFailed] = useState(false);
   const now = useNow();
   const offers = now === null ? [] : offersForUnit(space.unitId, now);
@@ -141,6 +143,10 @@ export function TenantPanel({ space, onClose, onWalkTo }: TenantPanelProps) {
               <button type="button" className="tenant-profile-walk" onClick={() => onWalkTo(space.unitId)}>
                 Walk me there
                 <Icon name="walk" size={14} />
+              </button>
+              <button type="button" className="tenant-profile-walk" onClick={() => onFastTravel(space.unitId)}>
+                Fast travel there
+                <Icon name="bolt" size={14} />
               </button>
               {space.website && (
                 <a href={space.website} target="_blank" rel="noopener noreferrer">

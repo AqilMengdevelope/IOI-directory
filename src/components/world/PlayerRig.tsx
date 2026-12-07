@@ -60,6 +60,10 @@ const NEARBY_RADIUS = 3.2;
 const CAMERA_LAMBDA = 6;
 const DRAG_SENSITIVITY = 0.005;
 const WHEEL_SENSITIVITY = 0.04;
+/** How fast the camera glides back to the character once it's told to recenter. */
+const RECENTER_LAMBDA = 5;
+/** The camera counts as "away" from the character once it's dragged further than this (world units). */
+const PANNED_DISTANCE = 1.5;
 
 const MOVE_KEYS = {
   forward: ["KeyW", "ArrowUp"],
@@ -110,6 +114,13 @@ interface RigState {
   proxy: { x: number; z: number; y: number };
   cameraReady: boolean;
   look: Vector3;
+  /** Where the camera's been dragged to, relative to the character (or to the mall centre in overview). */
+  panX: number;
+  panZ: number;
+  /** Gliding the pan back to zero. */
+  recentering: boolean;
+  /** Last "dragged away" state reported to the caller. */
+  panned: boolean;
 }
 
 function createRigState(): RigState {
@@ -140,6 +151,10 @@ function createRigState(): RigState {
     proxy: { x: 0, z: 0, y: 0 },
     cameraReady: false,
     look: new Vector3(),
+    panX: 0,
+    panZ: 0,
+    recentering: false,
+    panned: false,
   };
 }
 
@@ -239,6 +254,7 @@ function angleDelta(from: number, to: number): number {
 export function PlayerRig(props: PlayerRigProps) {
   const { floor, gender, onOpenLevelPicker } = props;
   const gl = useThree((state) => state.gl);
+  const camera = useThree((state) => state.camera);
 
   const latest = useRef(props);
   const rig = useRef<RigState>(createRigState());
@@ -253,10 +269,17 @@ export function PlayerRig(props: PlayerRigProps) {
   const floorData = useMemo(() => {
     const plan = getFloorPlan(floor);
     const [spawnX, spawnZ] = spawnPoint(floor);
+    const footprint = plan.footprint.map((point) => planToWorld(point));
     return {
+      bounds: {
+        minX: Math.min(...footprint.map((point) => point[0])),
+        maxX: Math.max(...footprint.map((point) => point[0])),
+        minZ: Math.min(...footprint.map((point) => point[1])),
+        maxZ: Math.max(...footprint.map((point) => point[1])),
+      },
       spawn: { x: spawnX, z: spawnZ },
       pad: { x: spawnX, z: spawnZ + PAD_OFFSET_Z },
-      footprint: plan.footprint.map((point) => planToWorld(point)),
+      footprint,
       walls: getWallSegments(floor),
       lifts: plan.amenities.filter((amenity) => amenity.kind === "lift").map((amenity) => planToWorld(amenity.at)),
       escalators: getEscalators(floor),
@@ -313,7 +336,37 @@ export function PlayerRig(props: PlayerRigProps) {
     s.padTimer = 0;
     s.padTriggered = false;
     s.nearbyTimer = NEARBY_INTERVAL;
+    s.panX = 0;
+    s.panZ = 0;
+    s.recentering = false;
   }, [floor, floorData, showRoute]);
+
+  // Fast travel: drop the character at the point straight away, ending any walk, and bring the camera along.
+  const teleportNonce = props.teleport?.nonce;
+  useEffect(() => {
+    const request = latest.current.teleport;
+    if (teleportNonce === undefined || !request) return;
+    const s = rig.current;
+    if (s.riding !== "none") return;
+    s.tween?.kill();
+    s.tween = null;
+    s.walking = false;
+    s.routeSpeed = 0;
+    showRoute(null);
+    [s.x, s.z] = request.to;
+    s.proxy.x = s.x;
+    s.proxy.z = s.z;
+    s.y = 0;
+    s.vy = 0;
+    s.stepDistance = 0;
+    s.recentering = true;
+    s.nearbyTimer = NEARBY_INTERVAL;
+  }, [teleportNonce, showRoute]);
+
+  // "Back to me": glide the camera back to the character.
+  useEffect(() => {
+    if (props.recenterNonce > 0) rig.current.recentering = true;
+  }, [props.recenterNonce]);
 
   // Walk to a shop's entrance along a real route (round shops, not through them), drawn on the floor.
   const walkNonce = props.walkTarget?.nonce;
@@ -462,36 +515,77 @@ export function PlayerRig(props: PlayerRigProps) {
     };
   }, []);
 
-  // Pointer drag to turn, wheel to zoom.
+  // Pointer: drag to look around the map, right-drag (Shift-drag, or two fingers) to turn, wheel to zoom.
+  // In first-person view a drag still turns the character.
   useEffect(() => {
     const element = gl.domElement;
-    let dragging = false;
-    let lastX = 0;
+    const pointers = new Map<number, { x: number; y: number }>();
+    let gesture: "pan" | "rotate" | "turn" | null = null;
+
+    /** Moves the camera's focus so the floor follows the pointer by (dx, dy) screen pixels. */
+    const panBy = (dx: number, dy: number) => {
+      const s = rig.current;
+      const direction = camera.getWorldDirection(scratchOffset);
+      const length = Math.hypot(direction.x, direction.z) || 1;
+      const forwardX = direction.x / length;
+      const forwardZ = direction.z / length;
+      // World units per screen pixel at the focus point; the tilted view stretches the floor vertically.
+      const fov = "fov" in camera ? MathUtils.degToRad((camera as { fov: number }).fov) : Math.PI / 4;
+      const unitsPerPixel = (2 * camera.position.distanceTo(s.look) * Math.tan(fov / 2)) / Math.max(1, element.clientHeight);
+      const tilt = 1 / Math.max(0.35, -direction.y);
+      // Right on screen is forward × up on the floor.
+      const rightX = -forwardZ;
+      const rightZ = forwardX;
+      let panX = s.panX - rightX * dx * unitsPerPixel + forwardX * dy * unitsPerPixel * tilt;
+      let panZ = s.panZ - rightZ * dx * unitsPerPixel + forwardZ * dy * unitsPerPixel * tilt;
+      // Keep the focus over the floor.
+      const { bounds } = floorDataRef.current;
+      const originX = latest.current.cameraMode === "overview" ? 0 : s.x;
+      const originZ = latest.current.cameraMode === "overview" ? 0 : s.z;
+      panX = MathUtils.clamp(originX + panX, bounds.minX, bounds.maxX) - originX;
+      panZ = MathUtils.clamp(originZ + panZ, bounds.minZ, bounds.maxZ) - originZ;
+      s.panX = panX;
+      s.panZ = panZ;
+      s.recentering = false;
+    };
 
     const onPointerDown = (event: PointerEvent) => {
-      if (event.button !== 0 || latest.current.cameraMode === "overview") return;
-      dragging = true;
-      lastX = event.clientX;
+      pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+      const mode = latest.current.cameraMode;
+      if (mode === "eye") {
+        gesture = event.button === 0 ? "turn" : null;
+        return;
+      }
+      const wantsRotate = event.button === 2 || (event.button === 0 && event.shiftKey) || pointers.size >= 2;
+      if (wantsRotate && mode === "follow") gesture = "rotate";
+      else if (event.button === 0 && pointers.size === 1) gesture = "pan";
     };
     const onPointerMove = (event: PointerEvent) => {
-      if (!dragging) return;
-      const dx = event.clientX - lastX;
-      lastX = event.clientX;
-      if (dx === 0) return;
+      const previous = pointers.get(event.pointerId);
+      if (!previous || !gesture) return;
+      const dx = event.clientX - previous.x;
+      const dy = event.clientY - previous.y;
+      pointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+      if (dx === 0 && dy === 0) return;
       element.style.cursor = "grabbing";
       const s = rig.current;
-      if (latest.current.cameraMode === "eye") {
+      if (gesture === "turn") {
         s.heading -= dx * DRAG_SENSITIVITY;
         s.targetHeading = s.heading;
+      } else if (gesture === "rotate") {
+        // With two fingers each one reports the move, so take half from each.
+        s.yaw += (dx * DRAG_SENSITIVITY) / Math.max(1, pointers.size);
       } else {
-        s.yaw += dx * DRAG_SENSITIVITY;
+        panBy(dx, dy);
       }
     };
-    const onPointerUp = () => {
-      if (!dragging) return;
-      dragging = false;
+    const onPointerUp = (event: PointerEvent) => {
+      pointers.delete(event.pointerId);
+      if (pointers.size > 0) return;
+      gesture = null;
       element.style.cursor = "";
     };
+    const onContextMenu = (event: MouseEvent) => event.preventDefault();
     const onWheel = (event: WheelEvent) => {
       event.preventDefault();
       const { zoom, onZoomChange } = latest.current;
@@ -503,16 +597,18 @@ export function PlayerRig(props: PlayerRigProps) {
     window.addEventListener("pointermove", onPointerMove);
     window.addEventListener("pointerup", onPointerUp);
     window.addEventListener("pointercancel", onPointerUp);
+    element.addEventListener("contextmenu", onContextMenu);
     element.addEventListener("wheel", onWheel, { passive: false });
     return () => {
       element.removeEventListener("pointerdown", onPointerDown);
       window.removeEventListener("pointermove", onPointerMove);
       window.removeEventListener("pointerup", onPointerUp);
       window.removeEventListener("pointercancel", onPointerUp);
+      element.removeEventListener("contextmenu", onContextMenu);
       element.removeEventListener("wheel", onWheel);
       element.style.cursor = "";
     };
-  }, [gl]);
+  }, [gl, camera]);
 
   // Unmount: stop any auto-walk.
   useEffect(() => {
@@ -745,18 +841,36 @@ export function PlayerRig(props: PlayerRigProps) {
       if (limbSet.rightLeg) limbSet.rightLeg.rotation.x = swing;
     }
 
+    // --- Camera pan: walking, an auto-walk or a ride brings the camera back to the character ---
+    if (mode === "eye" || hasInput || s.tween || riding) s.recentering = true;
+    if (s.recentering) {
+      const k = Math.exp(-RECENTER_LAMBDA * dt);
+      s.panX *= k;
+      s.panZ *= k;
+      if (Math.hypot(s.panX, s.panZ) < 0.02) {
+        s.panX = 0;
+        s.panZ = 0;
+        s.recentering = false;
+      }
+    }
+    const panned = Math.hypot(s.panX, s.panZ) > PANNED_DISTANCE;
+    if (panned !== s.panned) {
+      s.panned = panned;
+      p.onPannedChange(panned);
+    }
+
     // --- Camera ---
     const camera = state.camera;
     if (mode === "overview") {
-      scratchDesired.set(0, 140, 0.01);
-      scratchLook.set(0, 0, 0);
+      scratchDesired.set(s.panX, 140, s.panZ + 0.01);
+      scratchLook.set(s.panX, 0, s.panZ);
     } else if (mode === "eye") {
       const hx = Math.sin(s.heading);
       const hz = Math.cos(s.heading);
       scratchDesired.set(s.x - hx * 3.2, s.y + 1.25, s.z - hz * 3.2);
       scratchLook.set(s.x + hx * 4, s.y + 1.0, s.z + hz * 4);
     } else {
-      scratchLook.set(s.x, s.y + 0.8, s.z);
+      scratchLook.set(s.x + s.panX, s.y + 0.8, s.z + s.panZ);
       scratchOffset.copy(BASE_CAMERA_OFFSET).applyAxisAngle(UP, s.yaw).multiplyScalar(p.zoom);
       scratchDesired.copy(scratchLook).add(scratchOffset);
     }

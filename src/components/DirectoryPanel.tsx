@@ -12,6 +12,8 @@ interface DirectoryPanelProps {
   floor: FloorId;
   /** Go to a shop: walks there, riding to its level first when it's on another floor. */
   onVisit: (floor: FloorId, unitId: string) => void;
+  /** Skip the walk: appear at the shop straight away, on whichever level it's on. */
+  onFastTravel: (floor: FloorId, unitId: string) => void;
   onClose: () => void;
 }
 
@@ -49,7 +51,7 @@ function search(needle: string): Entry[] {
   return allEntries.filter((entry) => `${entry.space.name} ${entry.space.unitNumber} ${entry.space.category}`.toLowerCase().includes(needle));
 }
 
-export function DirectoryPanel({ floor, onVisit, onClose }: DirectoryPanelProps) {
+export function DirectoryPanel({ floor, onVisit, onFastTravel, onClose }: DirectoryPanelProps) {
   const [query, setQuery] = useState("");
   const [scope, setScope] = useState<Scope>("floor");
   // Browsing starts collapsed; a search starts with every matching group open. Each keeps its own toggles.
@@ -116,7 +118,7 @@ export function DirectoryPanel({ floor, onVisit, onClose }: DirectoryPanelProps)
       </div>
       <div className="panel-heading">
         <h1>Find a shop</h1>
-        <p className="directory-note">Search by name, unit or category, then tap a shop to walk there.</p>
+        <p className="directory-note">Search by name, unit or category, then tap a shop to walk there, or the bolt to fast travel.</p>
       </div>
       <label className="directory-search">
         <Icon name="search" size={16} />
@@ -172,29 +174,39 @@ export function DirectoryPanel({ floor, onVisit, onClose }: DirectoryPanelProps)
               {open && (
                 <div id={panelId}>
                   {group.entries.map(({ space, floor: spaceFloor }) => (
-                    <button
-                      className="directory-item"
-                      key={space.unitId}
-                      onClick={() => onVisit(spaceFloor, space.unitId)}
-                      aria-label={`Go to ${space.name}, ${floorTitle(spaceFloor)}, unit ${space.unitNumber}`}
-                    >
-                      <SpaceArt space={space} className="thumb" />
-                      <span className="item-text">
-                        <strong>{space.name}</strong>
-                        <span>{space.category}</span>
-                        <small>
-                          {space.unitNumber}
-                          {space.comingSoon ? (
-                            <span className="status-badge" data-kind="soon">Coming soon</span>
-                          ) : (
-                            fresh.has(space.unitId) && <span className="status-badge" data-kind="new">New</span>
-                          )}
-                          {withOffers.has(space.unitId) && <span className="status-badge" data-kind="offer">Offer</span>}
-                          {spaceFloor !== floor && <span className="floor-badge">{floorTitle(spaceFloor)}</span>}
-                        </small>
-                      </span>
-                      <Icon name={spaceFloor === floor ? "walk" : "layers"} size={16} />
-                    </button>
+                    <div className="directory-entry" key={space.unitId}>
+                      <button
+                        className="directory-item"
+                        onClick={() => onVisit(spaceFloor, space.unitId)}
+                        aria-label={`Go to ${space.name}, ${floorTitle(spaceFloor)}, unit ${space.unitNumber}`}
+                      >
+                        <SpaceArt space={space} className="thumb" />
+                        <span className="item-text">
+                          <strong>{space.name}</strong>
+                          <span>{space.category}</span>
+                          <small>
+                            {space.unitNumber}
+                            {space.comingSoon ? (
+                              <span className="status-badge" data-kind="soon">Coming soon</span>
+                            ) : (
+                              fresh.has(space.unitId) && <span className="status-badge" data-kind="new">New</span>
+                            )}
+                            {withOffers.has(space.unitId) && <span className="status-badge" data-kind="offer">Offer</span>}
+                            {spaceFloor !== floor && <span className="floor-badge">{floorTitle(spaceFloor)}</span>}
+                          </small>
+                        </span>
+                        <Icon name={spaceFloor === floor ? "walk" : "layers"} size={16} />
+                      </button>
+                      <button
+                        type="button"
+                        className="directory-fast-travel"
+                        aria-label={`Fast travel to ${space.name}`}
+                        title="Fast travel"
+                        onClick={() => onFastTravel(spaceFloor, space.unitId)}
+                      >
+                        <Icon name="bolt" size={15} />
+                      </button>
+                    </div>
                   ))}
                 </div>
               )}

@@ -21,6 +21,12 @@ export interface WalkTarget {
   nonce: number;
 }
 
+/** Request to jump the character straight to a world [x, z] point; `nonce` changes on every request. */
+export interface TeleportRequest {
+  to: [number, number];
+  nonce: number;
+}
+
 export interface PlayerRigProps {
   floor: FloorId;
   cameraMode: CameraMode;
@@ -47,6 +53,12 @@ export interface PlayerRigProps {
   onWalkEnd: (reason: "arrived" | "cancelled") => void;
   /** Written every frame with the character's position, for callers that plan routes. */
   playerRef: RefObject<{ x: number; z: number }>;
+  /** Fast travel: place the character here at once, cancelling any walk. */
+  teleport: TeleportRequest | null;
+  /** Changing this glides the camera back to the character after the map was dragged away. */
+  recenterNonce: number;
+  /** The camera has been dragged away from the character (true), or is back on it (false). */
+  onPannedChange: (panned: boolean) => void;
 }
 
 export interface WorldCanvasProps extends PlayerRigProps {

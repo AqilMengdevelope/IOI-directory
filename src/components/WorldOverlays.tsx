@@ -8,18 +8,37 @@ import type { WorldInput } from "@/components/world/types";
 interface FollowZoomProps {
   onZoomOut: () => void;
   onZoomIn: () => void;
+  /** Opens "Where are you?". */
+  onLocate: () => void;
 }
 
-export function FollowZoom({ onZoomOut, onZoomIn }: FollowZoomProps) {
+export function FollowZoom({ onZoomOut, onZoomIn, onLocate }: FollowZoomProps) {
   return (
-    <div className="follow-zoom" aria-label="Zoom">
+    <div className="follow-zoom" aria-label="Map controls">
       <button type="button" aria-label="Zoom out" onClick={onZoomOut}>
         {"−"}
       </button>
       <button type="button" aria-label="Zoom in" onClick={onZoomIn}>
         +
       </button>
+      <button type="button" className="follow-zoom-locate" aria-label="Where am I?" title="Where am I?" onClick={onLocate}>
+        <Icon name="locate" size={18} />
+      </button>
     </div>
+  );
+}
+
+interface BackToMeProps {
+  onClick: () => void;
+}
+
+/** Shown once the map's been dragged away from the character. */
+export function BackToMe({ onClick }: BackToMeProps) {
+  return (
+    <button type="button" className="back-to-me" onClick={onClick}>
+      <Icon name="locate" size={15} />
+      Back to me
+    </button>
   );
 }
 
@@ -101,7 +120,10 @@ export function WorldBottom({ onOpenNote }: WorldBottomProps) {
           <span className="separator">·</span> <kbd>Space</kbd> jump
         </span>
         <span className="separator">·</span>
-        <span>Drag to turn</span>
+        <span>Drag to look around</span>
+        <span className="desktop-controls">
+          <span className="separator">·</span> Right-drag to turn
+        </span>
         <span className="desktop-controls">
           <span className="separator">·</span> <kbd>E</kbd> open <span className="separator">·</span> <kbd>/</kbd> find
         </span>

@@ -5,12 +5,13 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { AppHeader } from "@/components/AppHeader";
 import { DirectoryPanel } from "@/components/DirectoryPanel";
 import { FloorSelector } from "@/components/FloorSelector";
+import { LocateModal } from "@/components/LocateModal";
 import { AboutModal, MessageModal, Modal } from "@/components/Modals";
 import { SettingsMenu } from "@/components/SettingsMenu";
 import { TenantPanel } from "@/components/TenantPanel";
 import { WhatsOnPanel } from "@/components/WhatsOnPanel";
-import { FollowZoom, RouteBanner, TouchSticks, UpDownPrompt, WorldBottom } from "@/components/WorldOverlays";
-import type { EscalatorRide, WalkTarget, WorldInput } from "@/components/world/types";
+import { BackToMe, FollowZoom, RouteBanner, TouchSticks, UpDownPrompt, WorldBottom } from "@/components/WorldOverlays";
+import type { EscalatorRide, TeleportRequest, WalkTarget, WorldInput } from "@/components/world/types";
 import {
   DEFAULT_FLOOR,
   FLOORS,
@@ -27,6 +28,7 @@ import {
   getFloorPlan,
   hasLiftNear,
   planToWorld,
+  unitEntrance,
 } from "@/lib/mall";
 import type { CameraMode, CharacterGender, FloorId, MusicMood } from "@/types/mall";
 
@@ -35,7 +37,7 @@ const WorldCanvas = dynamic(() => import("@/components/world/WorldCanvas"), {
   loading: () => <div className="loading-world">Building your view…</div>,
 });
 
-type ModalKind = "about" | "message" | "lift" | null;
+type ModalKind = "about" | "message" | "lift" | "locate" | null;
 type TransitionPhase = "idle" | "out" | "waiting";
 
 const FADE_MS = 280;
@@ -53,6 +55,24 @@ interface Visit {
 function unitPosition(floor: FloorId, unitId: string): [number, number] | null {
   const unit = getFloorPlan(floor).units.find((candidate) => candidate.id === unitId);
   return unit ? planToWorld(unit.labelPoint) : null;
+}
+
+/** World [x, z] just outside a unit's entrance, where fast travel drops the character. */
+function unitDoor(floor: FloorId, unitId: string): [number, number] | null {
+  const unit = getFloorPlan(floor).units.find((candidate) => candidate.id === unitId);
+  return unit ? unitEntrance(unit) : null;
+}
+
+/** The floor and unit an `?at=` link names, by unit id ("ioi-g-g-232") or unit number ("G-232"). */
+function findUnit(key: string): { floor: FloorId; unitId: string } | null {
+  const needle = key.trim().toLowerCase();
+  for (const floor of FLOOR_RAIL_ORDER) {
+    const space = getDirectory(floor).find(
+      (candidate) => candidate.unitId.toLowerCase() === needle || candidate.unitNumber.toLowerCase() === needle,
+    );
+    if (space) return { floor, unitId: space.unitId };
+  }
+  return null;
 }
 
 /**
@@ -97,6 +117,9 @@ export function Explorer() {
   const [ride, setRide] = useState<EscalatorRide | null>(null);
   const [arriveAt, setArriveAt] = useState<[number, number] | null>(null);
   const [walkTarget, setWalkTarget] = useState<WalkTarget | null>(null);
+  const [teleport, setTeleport] = useState<TeleportRequest | null>(null);
+  const [recenterNonce, setRecenterNonce] = useState(0);
+  const [panned, setPanned] = useState(false);
   const [visit, setVisit] = useState<Visit | null>(null);
   const [padPromptSteps, setPadPromptSteps] = useState<number | null>(null);
   const [status, setStatus] = useState(`${floorTitle(DEFAULT_FLOOR)} ready.`);
@@ -109,6 +132,8 @@ export function Explorer() {
   /** Mirrors `visit` for callbacks that run after a level change (the transition timers). */
   const visitRef = useRef<Visit | null>(null);
   const playerRef = useRef({ x: 0, z: 0 });
+  /** A fast travel to another level, finished once that level has loaded. */
+  const fastTravelRef = useRef<{ floor: FloorId; unitId: string } | null>(null);
 
   const updateVisit = useCallback((next: Visit | null) => {
     visitRef.current = next;
@@ -179,6 +204,17 @@ export function Explorer() {
     setPhase("idle");
     setPendingFloor(null);
     setStatus(`${floorTitle(next)} ready.`);
+    // Finish a fast travel: drop the character at the shop's door and open its profile.
+    const jump = fastTravelRef.current;
+    if (jump) {
+      fastTravelRef.current = null;
+      const door = jump.floor === next ? unitDoor(next, jump.unitId) : null;
+      if (door) {
+        setTeleport({ to: door, nonce: Date.now() });
+        setSelectedUnitId(jump.unitId);
+      }
+      return;
+    }
     // Continue a directory trip: walk to the shop if it's on this level, else ride on towards it.
     const trip = visitRef.current;
     if (!trip) return;
@@ -261,6 +297,41 @@ export function Explorer() {
     },
     [floor, phase, ride, changeFloor, walkTo, startRide, updateVisit],
   );
+
+  // Fast travel: skip the walk and appear at the shop's door, switching level first if need be.
+  const fastTravel = useCallback(
+    (targetFloor: FloorId, unitId: string) => {
+      if (phase !== "idle" || ride !== null) return;
+      const door = unitDoor(targetFloor, unitId);
+      if (!door) return;
+      const name = getDirectory(targetFloor).find((space) => space.unitId === unitId)?.name ?? "the shop";
+      setDirectoryOpen(false);
+      setWhatsOnOpen(false);
+      setModal(null);
+      updateVisit(null);
+      setWalkTarget(null);
+      if (targetFloor === floor) {
+        setTeleport({ to: door, nonce: Date.now() });
+        setSelectedUnitId(unitId);
+        setStatus(`Fast travelled to ${name}.`);
+        return;
+      }
+      fastTravelRef.current = { floor: targetFloor, unitId };
+      setStatus(`Fast travelling to ${name} on ${floorTitle(targetFloor)}.`);
+      changeFloor(targetFloor, door);
+    },
+    [floor, phase, ride, changeFloor, updateVisit],
+  );
+
+  // A link like /?at=G-232 (say, from a QR code by a shop) starts the visitor at that shop.
+  const startedAtRef = useRef(false);
+  useEffect(() => {
+    if (startedAtRef.current) return;
+    startedAtRef.current = true;
+    const at = new URLSearchParams(window.location.search).get("at");
+    const target = at ? findUnit(at) : null;
+    if (target) fastTravel(target.floor, target.unitId);
+  }, [fastTravel]);
 
   const cancelVisit = useCallback(() => {
     updateVisit(null);
@@ -461,6 +532,9 @@ export function Explorer() {
             onRideEnd={handleRideEnd}
             onWalkEnd={handleWalkEnd}
             playerRef={playerRef}
+            teleport={teleport}
+            recenterNonce={recenterNonce}
+            onPannedChange={setPanned}
             onSelectUnit={handleSelectUnit}
             onReady={handleReady}
           />
@@ -468,7 +542,12 @@ export function Explorer() {
           <FollowZoom
             onZoomOut={() => handleZoomChange(zoom + ZOOM_STEP)}
             onZoomIn={() => handleZoomChange(zoom - ZOOM_STEP)}
+            onLocate={() => {
+              setSettingsOpen(false);
+              setModal("locate");
+            }}
           />
+          {panned && !visit && <BackToMe onClick={() => setRecenterNonce((current) => current + 1)} />}
           {padPromptVisible && (
             <button type="button" className="proximity-prompt pad-prompt" onClick={() => setModal("lift")}>
               <span>
@@ -521,6 +600,7 @@ export function Explorer() {
           <DirectoryPanel
             floor={floor}
             onVisit={visitSpace}
+            onFastTravel={fastTravel}
             onClose={() => setDirectoryOpen(false)}
           />
         )}
@@ -531,6 +611,7 @@ export function Explorer() {
             space={selectedSpace}
             onClose={() => setSelectedUnitId(null)}
             onWalkTo={walkTo}
+            onFastTravel={(unitId) => fastTravel(floor, unitId)}
           />
         )}
       </div>
@@ -539,6 +620,7 @@ export function Explorer() {
       </div>
       {modal === "about" && <AboutModal onClose={() => setModal(null)} />}
       {modal === "message" && <MessageModal onClose={() => setModal(null)} />}
+      {modal === "locate" && <LocateModal floor={floor} onPick={fastTravel} onClose={() => setModal(null)} />}
       {modal === "lift" && (
         <Modal label="Choose a level" className="lift-modal" heading="Choose a level" onClose={() => setModal(null)}>
           <div className="lift-grid">

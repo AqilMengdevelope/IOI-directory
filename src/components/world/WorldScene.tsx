@@ -351,6 +351,8 @@ export function WorldScene({ floor, nearbyUnitId, onSelectUnit }: WorldSceneProp
   const nearbyPosition = nearbyUnit ? planToWorld(nearbyUnit.labelPoint) : null;
 
   const handleTileClick = (event: ThreeEvent<MouseEvent>) => {
+    // A drag that ends over a shop is the map being moved, not a pick.
+    if (event.delta > 6) return;
     const id = unitIdForFace(world, event.faceIndex);
     if (!id) return;
     event.stopPropagation();

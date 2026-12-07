@@ -31,7 +31,7 @@ export default function WorldCanvas(props: WorldCanvasProps) {
       dpr={[1, 2]}
       flat
       gl={{ antialias: true }}
-      aria-label="Interactive IOI City Mall floor. WASD to walk, space to jump, drag to turn."
+      aria-label="Interactive IOI City Mall floor. WASD to walk, space to jump, drag to look around, right-drag to turn."
       fallback={<div className="world-fallback">WebGL is unavailable. The spaces list still works.</div>}
     >
       <color attach="background" args={[WORLD_BACKGROUND]} />
@@ -61,6 +61,9 @@ export default function WorldCanvas(props: WorldCanvasProps) {
           onRideEnd={props.onRideEnd}
           onWalkEnd={props.onWalkEnd}
           playerRef={props.playerRef}
+          teleport={props.teleport}
+          recenterNonce={props.recenterNonce}
+          onPannedChange={props.onPannedChange}
         />
       </Suspense>
       <ReadySignal onReady={props.onReady} />
