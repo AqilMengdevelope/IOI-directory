@@ -16,6 +16,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: read
 
 concurrency:
   group: ioi-sync
@@ -88,6 +89,29 @@ jobs:
           cat "$RUNNER_TEMP/summary.md" >> "$GITHUB_STEP_SUMMARY"
           echo "" >> "$GITHUB_STEP_SUMMARY"
           echo "PR: $url" >> "$GITHUB_STEP_SUMMARY"
+
+      # Merging straight away killed the PR's CI run before it could start ("workflow file issue"), so
+      # wait for that run and only merge if it passes. A failing run leaves the PR open for review.
+      - name: Wait for CI on the PR
+        if: steps.pr.outputs.url != '' && steps.sync.outputs.review != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          URL: ${{ steps.pr.outputs.url }}
+        run: |
+          sha=$(gh pr view "$URL" --json headRefOid --jq .headRefOid)
+          run_id=""
+          for _ in $(seq 1 30); do
+            run_id=$(gh run list --workflow ci.yml --commit "$sha" --event pull_request --limit 1 \
+              --json databaseId --jq '.[0].databaseId // empty')
+            [ -n "$run_id" ] && break
+            sleep 10
+          done
+          if [ -z "$run_id" ]; then
+            echo "::error::CI never started for $sha; leaving the PR open."
+            exit 1
+          fi
+          echo "Waiting for CI run $run_id"
+          gh run watch "$run_id" --exit-status --interval 20
 
       - name: Merge (redeploys the site)
         if: steps.pr.outputs.url != '' && steps.sync.outputs.review != 'true'
