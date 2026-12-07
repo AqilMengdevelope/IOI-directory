@@ -23,7 +23,9 @@ concurrency:
 
 jobs:
   sync:
-    runs-on: ubuntu-latest
+    # Abuzz answers 403 to GitHub's hosted runners (since 2026-12-07), so this runs on the owner's Mac,
+    # registered as a self-hosted runner. If the Mac is asleep, the job waits in the queue until it wakes.
+    runs-on: [self-hosted, macOS]
     timeout-minutes: 30
 
     steps:
@@ -36,15 +38,16 @@ jobs:
           node-version: 24
           cache: npm
 
+      # A throwaway virtualenv from the machine's own python3 (setup-python is unreliable on self-hosted
+      # Macs, and Homebrew's Python refuses global pip installs). The sync script reads $PYTHON.
       - name: Setup Python
-        uses: actions/setup-python@v6
-        with:
-          python-version: "3.12"
+        run: |
+          python3 -m venv "$RUNNER_TEMP/py"
+          "$RUNNER_TEMP/py/bin/pip" install --quiet --upgrade pip pillow
+          echo "PYTHON=$RUNNER_TEMP/py/bin/python" >> "$GITHUB_ENV"
 
       - name: Install dependencies
-        run: |
-          npm ci
-          pip install pillow
+        run: npm ci
 
       - name: Check the mall's directory
         id: sync
