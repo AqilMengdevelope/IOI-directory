@@ -6921,17 +6921,21 @@
    "floorLabel": "Level 3"
   },
   {
-   "unitId": "ioi-3-76722-24162-1800",
-   "poiId": null,
-   "unitNumber": "L3-76722_24162",
-   "name": "Unit ?",
-   "category": "Details under review",
-   "description": null,
+   "unitId": "ioi-3-lg-k203",
+   "poiId": "6b16534c535105cf2692ded8",
+   "unitNumber": "LG-K203",
+   "name": "Ningji",
+   "category": "Food & Beverages",
+   "description": "Traditional lemon tea can be thirsty-quenching but often too sour or astringent. To create a refreshing lemon tea suitable for more people, our young founders established the Ningji brand in Changsha. Inheriting the city's vibrant spirit and continuously exploring raw materials, Ningji offers a creative lemon tea that provides a feast for both the taste buds and the mind.",
    "phone": null,
    "website": null,
    "tenantKey": null,
-   "thumb": null,
-   "logo": null,
+   "thumb": "/ioi/logos/63292021-5eb8-443b-acfd-dd1a7b8d8f6b.jpg",
+   "logo": {
+    "src": "/ioi/logos/63292021-5eb8-443b-acfd-dd1a7b8d8f6b.jpg",
+    "w": 256,
+    "h": 160
+   },
    "photo": null,
    "hours": null,
    "floorLabel": "Level 3"
@@ -8107,11 +8111,11 @@
    "floorLabel": "Lower Ground"
   },
   {
-   "unitId": "ioi-lg-75416-22329-600",
-   "poiId": null,
-   "unitNumber": "LG-75416_22329",
-   "name": "Unit ?",
-   "category": "Details under review",
+   "unitId": "ioi-lg-lg-k217-44",
+   "poiId": "6b161298535105cf2692dbc5",
+   "unitNumber": "LG-K217",
+   "name": "Beutea",
+   "category": "Eat & Drink",
    "description": null,
    "phone": null,
    "website": null,
@@ -8363,17 +8367,21 @@
    "floorLabel": "Lower Ground"
   },
   {
-   "unitId": "ioi-lg-58900-29114-600",
-   "poiId": null,
+   "unitId": "ioi-lg-oriental-kopi",
+   "poiId": "6b1775ee535105cf2692defc",
    "unitNumber": "LG-58900_29114",
-   "name": "Unit ?",
-   "category": "Details under review",
-   "description": null,
+   "name": "Oriental Kopi",
+   "category": "Food & Beverages",
+   "description": "Oriental Kopi prides itself in serving mouthwatering NanYang cuisine that is borne of age-old recipes and traditions. Signature dishes include Oriental Coffee, Portuguese EggTart & Polo Bun.",
    "phone": null,
    "website": null,
    "tenantKey": null,
-   "thumb": null,
-   "logo": null,
+   "thumb": "/ioi/logos/16913ebc-c204-44bd-ad6e-2aaf95b1a20d.jpg",
+   "logo": {
+    "src": "/ioi/logos/16913ebc-c204-44bd-ad6e-2aaf95b1a20d.jpg",
+    "w": 256,
+    "h": 256
+   },
    "photo": null,
    "hours": null,
    "floorLabel": "Lower Ground"
@@ -10062,17 +10070,17 @@
    "unitId": "ioi-lg-lg-39",
    "poiId": "672b30bd5351051c3ee4dc01",
    "unitNumber": "LG-39",
-   "name": "Bhai Jim Jum",
-   "category": "Details under review",
-   "description": "Bhai Jim Jum is a Thai restaurant that focuses and specializes in Thai style hot pot and street foods.",
+   "name": "Rich Kopitiam",
+   "category": "Restaurant",
+   "description": null,
    "phone": null,
    "website": null,
    "tenantKey": null,
-   "thumb": "/ioi/logos/b24ecd15-5c5f-42e0-a74b-384a1e3f8fba.jpg",
+   "thumb": "/ioi/logos/2bd12b37-aa44-4c35-8169-353ca717b2ec.jpg",
    "logo": {
-    "src": "/ioi/logos/b24ecd15-5c5f-42e0-a74b-384a1e3f8fba.jpg",
+    "src": "/ioi/logos/2bd12b37-aa44-4c35-8169-353ca717b2ec.jpg",
     "w": 256,
-    "h": 256
+    "h": 61
    },
    "photo": null,
    "hours": null,
@@ -12758,7 +12766,7 @@
    "unitNumber": "GL1-246",
    "name": "Zeekr",
    "category": "Automotive",
-   "description": null,
+   "description": "Zeekr is a premium electric mobility brand combining innovative technology, sophisticated design, and intelligent performance. Redefining modern luxury, Zeekr delivers exceptional comfort, connectivity, and a new way of experiencing electric mobility.",
    "phone": null,
    "website": null,
    "tenantKey": null,
@@ -12768,7 +12776,11 @@
     "w": 256,
     "h": 256
    },
-   "photo": null,
+   "photo": {
+    "src": "/ioi/cards/9f96d4f2-fc4c-442b-b2e5-62620204f9a7.jpg",
+    "w": 720,
+    "h": 450
+   },
    "hours": null,
    "floorLabel": "Ground"
   },
@@ -12862,6 +12874,74 @@
    },
    "photo": null,
    "hours": null,
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-60061-29160-0",
+   "poiId": null,
+   "unitNumber": "G-60061_29160",
+   "name": "Unit ?",
+   "category": "Details under review",
+   "description": null,
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": null,
+   "logo": null,
+   "photo": null,
+   "hours": null,
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-58885-28235-0",
+   "poiId": null,
+   "unitNumber": "G-58885_28235",
+   "name": "Unit ?",
+   "category": "Details under review",
+   "description": null,
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": null,
+   "logo": null,
+   "photo": null,
+   "hours": null,
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-59484-25028-0",
+   "poiId": null,
+   "unitNumber": "G-59484_25028",
+   "name": "Unit ?",
+   "category": "Details under review",
+   "description": null,
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": null,
+   "logo": null,
+   "photo": null,
+   "hours": null,
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-g-23",
+   "poiId": "672b2d5b5351051c3ee4d98e",
+   "unitNumber": "G-23",
+   "name": "Barry Smith",
+   "category": "Footwear",
+   "description": "Quality is our culture and we strive for excellence in our products and services. Total satisfaction of our customer is our ultimate success! Travel light, travel smart!",
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": "/ioi/logos/ef2f78d7-1e58-4ec2-bfc4-d16ecd5d3b11.png",
+   "logo": {
+    "src": "/ioi/logos/ef2f78d7-1e58-4ec2-bfc4-d16ecd5d3b11.png",
+    "w": 256,
+    "h": 256
+   },
+   "photo": null,
+   "hours": "10AM - 10PM",
    "floorLabel": "Ground"
   },
   {
@@ -12968,22 +13048,6 @@
     "w": 256,
     "h": 256
    },
-   "photo": null,
-   "hours": null,
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-62194-31415-0",
-   "poiId": null,
-   "unitNumber": "G-62194_31415",
-   "name": "Unit ?",
-   "category": "Details under review",
-   "description": null,
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": null,
-   "logo": null,
    "photo": null,
    "hours": null,
    "floorLabel": "Ground"
@@ -13128,6 +13192,158 @@
     "w": 256,
     "h": 256
    },
+   "photo": null,
+   "hours": null,
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-64318-29054-0",
+   "poiId": null,
+   "unitNumber": "G-64318_29054",
+   "name": "Unit ?",
+   "category": "Details under review",
+   "description": null,
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": null,
+   "logo": null,
+   "photo": null,
+   "hours": null,
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-63035-29149-0",
+   "poiId": null,
+   "unitNumber": "G-63035_29149",
+   "name": "Unit ?",
+   "category": "Details under review",
+   "description": null,
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": null,
+   "logo": null,
+   "photo": null,
+   "hours": null,
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-62803-23614-0",
+   "poiId": null,
+   "unitNumber": "G-62803_23614",
+   "name": "Unit ?",
+   "category": "Details under review",
+   "description": null,
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": null,
+   "logo": null,
+   "photo": null,
+   "hours": null,
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-62503-27329-0",
+   "poiId": null,
+   "unitNumber": "G-62503_27329",
+   "name": "Unit ?",
+   "category": "Details under review",
+   "description": null,
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": null,
+   "logo": null,
+   "photo": null,
+   "hours": null,
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-65262-27130-0",
+   "poiId": null,
+   "unitNumber": "G-65262_27130",
+   "name": "Unit ?",
+   "category": "Details under review",
+   "description": null,
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": null,
+   "logo": null,
+   "photo": null,
+   "hours": null,
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-65601-22573-0",
+   "poiId": null,
+   "unitNumber": "G-65601_22573",
+   "name": "Unit ?",
+   "category": "Details under review",
+   "description": null,
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": null,
+   "logo": null,
+   "photo": null,
+   "hours": null,
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-pokok",
+   "poiId": "672b3d725351052ffe16da08",
+   "unitNumber": "G-63458_21558",
+   "name": "POKOK",
+   "category": "Café & Restaurant",
+   "description": "Indulge in your food cravings and turn your daydreams into reality with Pokok! Come experience an array of delectable dishes that will tantalize your taste buds.",
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": "/ioi/logos/18d84fa5-9b3e-4584-934d-ea25e05185c1.jpg",
+   "logo": {
+    "src": "/ioi/logos/18d84fa5-9b3e-4584-934d-ea25e05185c1.jpg",
+    "w": 256,
+    "h": 256
+   },
+   "photo": null,
+   "hours": "10AM - 10PM",
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-g-26",
+   "poiId": "672b3d1f5351052ffe16d947",
+   "unitNumber": "G-26",
+   "name": "K Fry Urban Korean",
+   "category": "Café & Restaurant",
+   "description": "Our chicken are delivered FRESH DAILY, never frozen, ONLY CHILLED. Using a unique Korean Double Frying Method, our well marinated Chicken are fried to JUICY, CRISPY PERFECTION! Try it in all the 7 different flavours including Korean favourites, Spicy Yangnyeom, Soya Garlic and Honey Butter!",
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": "/ioi/logos/5cad2b24-79ba-47a6-a2af-23db9f8eee69.jpg",
+   "logo": {
+    "src": "/ioi/logos/5cad2b24-79ba-47a6-a2af-23db9f8eee69.jpg",
+    "w": 256,
+    "h": 256
+   },
+   "photo": null,
+   "hours": "10AM - 10PM",
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-59444-22290-0",
+   "poiId": null,
+   "unitNumber": "G-59444_22290",
+   "name": "Unit ?",
+   "category": "Details under review",
+   "description": null,
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": null,
+   "logo": null,
    "photo": null,
    "hours": null,
    "floorLabel": "Ground"
@@ -13730,9 +13946,9 @@
    "floorLabel": "Ground"
   },
   {
-   "unitId": "ioi-g-59377-31415-0",
+   "unitId": "ioi-g-58321-31380-0",
    "poiId": null,
-   "unitNumber": "G-59377_31415",
+   "unitNumber": "G-58321_31380",
    "name": "Unit ?",
    "category": "Details under review",
    "description": null,
@@ -13783,6 +13999,250 @@
    },
    "photo": null,
    "hours": null,
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-kipling",
+   "poiId": "6892acf8535105b285e22066",
+   "unitNumber": "G-60329_33463",
+   "name": "Kipling",
+   "category": "Bag & Leather Goods",
+   "description": "KIPLING offers a wide range of stylish, lightweight and practical designer handbags, totes, backpacks, luggage, wallets, accessories & more.",
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": "/ioi/logos/d5d1daf8-f9c4-4e42-9355-29aa02bb22e4.png",
+   "logo": {
+    "src": "/ioi/logos/d5d1daf8-f9c4-4e42-9355-29aa02bb22e4.png",
+    "w": 256,
+    "h": 160
+   },
+   "photo": null,
+   "hours": null,
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-g-16-17",
+   "poiId": "672b2d005351051c3ee4d8b2",
+   "unitNumber": "G-16&17",
+   "name": "MUJI 無印良品",
+   "category": "Home & Living",
+   "description": "MUJI, originally founded in Japan in 1980, offers a wide variety of good quality products including household goods, apparel and food. Mujirushi Ryohin, MUJI in Japanese, translates as “no-brand quality goods.”\n\nMUJI is based on three core principles, which remain unchange:\n\n1. Selection of materials\n\n2. Streamlining of processes\n\n3. Simplification of packages\n\nMUJI's products, born from an extremely rational manufacturing process, are succinct, but they are not in the minimalist style. That is, they are like empty vessels. Simplicity and emptiness yield the ultimate universality, embracing the feelings and thoughts of all people.",
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": "/ioi/logos/851b299b-d303-4912-aba2-ec5c270e4808.jpg",
+   "logo": {
+    "src": "/ioi/logos/851b299b-d303-4912-aba2-ec5c270e4808.jpg",
+    "w": 225,
+    "h": 225
+   },
+   "photo": null,
+   "hours": "10AM - 10PM",
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-54575-36878-0",
+   "poiId": null,
+   "unitNumber": "G-54575_36878",
+   "name": "Unit ?",
+   "category": "Details under review",
+   "description": null,
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": null,
+   "logo": null,
+   "photo": null,
+   "hours": null,
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-g11-3",
+   "poiId": "672b3d225351052ffe16d94b",
+   "unitNumber": "G11-3",
+   "name": "Uniqlo",
+   "category": "Ladies & Men Fashion",
+   "description": "Shop stylish and comfortable clothes for women, men, kids and babies. Browse fashionable, affordable, high quality basics that are perfect for every season with groundbreaking technology. Clothing are designed to make everyone’s life better. It is simple, high-quality, everyday clothing with a practical sense of beauty with ingenious details, and is thought through with life’s needs in mind, always evolving.",
+   "phone": "03-86836295",
+   "website": "http://www.uniqlo.com/my/",
+   "tenantKey": null,
+   "thumb": "/ioi/logos/b378dc62-a9b4-4ecd-b976-d9a68eb0d594.png",
+   "logo": {
+    "src": "/ioi/logos/b378dc62-a9b4-4ecd-b976-d9a68eb0d594.png",
+    "w": 256,
+    "h": 116
+   },
+   "photo": {
+    "src": "/ioi/cards/3d1820b0-9751-4da0-af2c-484131503bc5.jpg",
+    "w": 720,
+    "h": 450
+   },
+   "hours": "10AM - 10PM",
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-g-10",
+   "poiId": "672b2fd05351051c3ee4d9c9",
+   "unitNumber": "G-10",
+   "name": "H&M",
+   "category": "Ladies & Men Fashion",
+   "description": "\"We are a design-driven, creative and responsible global fashion company. Around 104,000 employees worldwide work passionately to always exceed customer expectations. Founded in 1947, H&M is a global fashion brand and pioneer of design collaborations with style icons such as Karl Lagerfeld, Stella McCartney, Viktor & Rolf, Roberto Cavalli, Sonia Rykiel and Lanvin.\"",
+   "phone": "03-8953 9554",
+   "website": "https://www.hm.com/my/",
+   "tenantKey": null,
+   "thumb": "/ioi/logos/fbda94a3-b87b-491a-9819-c2c0fb8c2311.png",
+   "logo": {
+    "src": "/ioi/logos/fbda94a3-b87b-491a-9819-c2c0fb8c2311.png",
+    "w": 256,
+    "h": 176
+   },
+   "photo": {
+    "src": "/ioi/cards/8b742585-74f1-4058-999c-dcad17553282.jpg",
+    "w": 600,
+    "h": 400
+   },
+   "hours": "10AM - 10PM",
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-the-ordinary",
+   "poiId": "6882fe3f535105b285e2164c",
+   "unitNumber": "G-42720_30871",
+   "name": "The Ordinary",
+   "category": "Beauty",
+   "description": "The Ordinary is a science-led skincare brand known for its transparent approach to beauty. Offering high-quality formulations with active ingredients at honest prices, the brand focuses on efficacy, clarity, and ingredient integrity to deliver targeted skincare solutions for various skin concerns.",
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": "/ioi/logos/3d6a085a-6d9b-4387-a4b8-cb713dfd0777.jpg",
+   "logo": {
+    "src": "/ioi/logos/3d6a085a-6d9b-4387-a4b8-cb713dfd0777.jpg",
+    "w": 256,
+    "h": 256
+   },
+   "photo": null,
+   "hours": null,
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-g-9a",
+   "poiId": "672b3d735351052ffe16da0e",
+   "unitNumber": "G-9A",
+   "name": "Laneige",
+   "category": "Beauty, Skincare & Perfumery",
+   "description": "FEEL the GLOW, LANEIGE - Radiance on my skin, confidence in my life",
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": "/ioi/logos/4734c99e-9804-4225-9a4f-672b880f587f.jpg",
+   "logo": {
+    "src": "/ioi/logos/4734c99e-9804-4225-9a4f-672b880f587f.jpg",
+    "w": 256,
+    "h": 256
+   },
+   "photo": null,
+   "hours": "10AM - 10PM",
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-g-7",
+   "poiId": "672b3cd35351052ffe16d894",
+   "unitNumber": "G-7",
+   "name": "Lush Fresh Handmade Cosmetics",
+   "category": "Beauty, Skincare & Perfumery",
+   "description": "Since establishing 24 years ago, Lush has been driven by innovation and its ethics. Creators of pioneering beauty products such as the fizzing bath bomb, shower jellies and solid shampoo bars, Lush places emphasis on fresh ingredients like organic fruits and vegetables. Lush fights tirelessly against animal testing and operates a thoroughly comprehensive Ethical Buying department, supporting Fair Trade and Community Trade initiatives. Lush leads the cosmetics industry in combating over-packaging by running public awareness campaigns and developing products that can be sold ‘naked’ to the consumer without any packaging. Fun fact: This is the first Lush Store that have a Party Area!",
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": "/ioi/logos/4eef74ea-2f53-4d20-95ee-d842b149826d.png",
+   "logo": {
+    "src": "/ioi/logos/4eef74ea-2f53-4d20-95ee-d842b149826d.png",
+    "w": 256,
+    "h": 55
+   },
+   "photo": null,
+   "hours": "10AM - 10PM",
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-g5-2",
+   "poiId": "672b2fd25351051c3ee4d9d0",
+   "unitNumber": "G5-2",
+   "name": "innisfree",
+   "category": "Beauty, Skincare & Perfumery",
+   "description": "Innisfree is a natural brand that shares the benefits of nature, from the pristine island of Jeju for healthy beauty and pursues an eco-friendly green life to preserve the balance of nature.",
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": "/ioi/logos/e0ccd873-3246-4d7b-b5d3-6fc33c45e11a.jpg",
+   "logo": {
+    "src": "/ioi/logos/e0ccd873-3246-4d7b-b5d3-6fc33c45e11a.jpg",
+    "w": 256,
+    "h": 217
+   },
+   "photo": null,
+   "hours": "10AM - 10PM",
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-g-4",
+   "poiId": "672b31655351051c3ee4ddab",
+   "unitNumber": "G-4",
+   "name": "Klinik Mediviron",
+   "category": "Clinic, Medical & Dental",
+   "description": "We are the Medical Clinic provide the below Service and Facilities - General Medical Consultation & Treatment, Pre-employment Medical Check-up, Health Screening (General Blood Test, Genetic Screening, Cancer Screening, Premarital Screening, Pap Smear Test), Rapid Test (Influenza Test, Dengue Test, Covid-19 RTK/PCR Test, Urine Drug & Pregnancy Test) and Blood Test (Full Blood Count), Sexually Transmitted Disease (Screening & Treatment), Minor Procedures (Toilet & Suturing/ Incision & Drainage), Occupational Health Services, Mental Health Assessment, Substance Addiction Consultation (Opiate Dependence), House Call / Onsite Emergency Response (Within IOI City Mall, Putrajaya only), Vaccinations (Children/Paediatrics , Umrah/Haji Vaccination, Typhoid, Hep A/B, Influenza and others)",
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": "/ioi/logos/4bfe4df9-3d10-422e-a561-5f6ec0067b6e.png",
+   "logo": {
+    "src": "/ioi/logos/4bfe4df9-3d10-422e-a561-5f6ec0067b6e.png",
+    "w": 256,
+    "h": 256
+   },
+   "photo": null,
+   "hours": "10AM - 10PM",
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-g-8b",
+   "poiId": "672b31725351051c3ee4ddcb",
+   "unitNumber": "G-8B",
+   "name": "Nike",
+   "category": "Ladies & Men Fashion",
+   "description": "Nike offers a wide range of innovative sportswear, footwear, and accessories for men, women, and kids. Designed for both performance and lifestyle, Nike combines comfort, quality, and iconic style for every athlete.",
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": "/ioi/logos/60c27937-1703-4584-8cd5-8e7071a1d06e.jpg",
+   "logo": {
+    "src": "/ioi/logos/60c27937-1703-4584-8cd5-8e7071a1d06e.jpg",
+    "w": 256,
+    "h": 187
+   },
+   "photo": null,
+   "hours": "10AM - 10PM",
+   "floorLabel": "Ground"
+  },
+  {
+   "unitId": "ioi-g-g-8a",
+   "poiId": "672b3d225351052ffe16d94c",
+   "unitNumber": "G-8A",
+   "name": "Typo",
+   "category": "Gifts & Souvenirs",
+   "description": "Typo is a one stop concept store filled with supercool gift ideas, fashionable stationery, awesome room-bling and other irresistible products.",
+   "phone": null,
+   "website": null,
+   "tenantKey": null,
+   "thumb": "/ioi/logos/9acf23cc-bd32-4af8-9963-5c2ac4a05fea.png",
+   "logo": {
+    "src": "/ioi/logos/9acf23cc-bd32-4af8-9963-5c2ac4a05fea.png",
+    "w": 256,
+    "h": 118
+   },
+   "photo": null,
+   "hours": "10AM - 10PM",
    "floorLabel": "Ground"
   },
   {
@@ -14267,13 +14727,21 @@
    "unitNumber": "GE-3A",
    "name": "Barbeque Nation",
    "category": "Food & Beverages",
-   "description": null,
+   "description": "Indian authentic food chain with over 200+ outlets across the globe. One of the leading casual dining chains in India, Barbeque Nation pioneered the concept of over the table barbeque live grills embedded in dining tables - allowing guests to grill their own barbecues right at their tables. Indian cuisine is a natural part of the diet in the markets in which the Barbeque Nation Restaurants operate. We continue to offer new menu options, both vegetarian and non-vegetarian, largely based on Indian cuisine and use seasonal customer preferences to introduce new dishes. We also run popular food festivals at our Barbeque Nation Restaurants, thereby offering our customers a range of Indian and international cuisines.",
    "phone": null,
    "website": null,
    "tenantKey": null,
-   "thumb": null,
-   "logo": null,
-   "photo": null,
+   "thumb": "/ioi/logos/20a5c7b6-b391-4be0-a32c-298552e71369.png",
+   "logo": {
+    "src": "/ioi/logos/20a5c7b6-b391-4be0-a32c-298552e71369.png",
+    "w": 256,
+    "h": 144
+   },
+   "photo": {
+    "src": "/ioi/cards/2b02105d-61ca-4cfa-9dc0-979714e8fb28.png",
+    "w": 720,
+    "h": 450
+   },
    "hours": null,
    "floorLabel": "Ground"
   },
@@ -14498,197 +14966,9 @@
    "floorLabel": "Ground"
   },
   {
-   "unitId": "ioi-g-the-ordinary",
-   "poiId": "6882fe3f535105b285e2164c",
-   "unitNumber": "G-42720_30871",
-   "name": "The Ordinary",
-   "category": "Beauty",
-   "description": "The Ordinary is a science-led skincare brand known for its transparent approach to beauty. Offering high-quality formulations with active ingredients at honest prices, the brand focuses on efficacy, clarity, and ingredient integrity to deliver targeted skincare solutions for various skin concerns.",
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": "/ioi/logos/3d6a085a-6d9b-4387-a4b8-cb713dfd0777.jpg",
-   "logo": {
-    "src": "/ioi/logos/3d6a085a-6d9b-4387-a4b8-cb713dfd0777.jpg",
-    "w": 256,
-    "h": 256
-   },
-   "photo": null,
-   "hours": null,
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-g-9a",
-   "poiId": "672b3d735351052ffe16da0e",
-   "unitNumber": "G-9A",
-   "name": "Laneige",
-   "category": "Beauty, Skincare & Perfumery",
-   "description": "FEEL the GLOW, LANEIGE - Radiance on my skin, confidence in my life",
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": "/ioi/logos/4734c99e-9804-4225-9a4f-672b880f587f.jpg",
-   "logo": {
-    "src": "/ioi/logos/4734c99e-9804-4225-9a4f-672b880f587f.jpg",
-    "w": 256,
-    "h": 256
-   },
-   "photo": null,
-   "hours": "10AM - 10PM",
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-g-8a",
-   "poiId": "672b3d225351052ffe16d94c",
-   "unitNumber": "G-8A",
-   "name": "Typo",
-   "category": "Gifts & Souvenirs",
-   "description": "Typo is a one stop concept store filled with supercool gift ideas, fashionable stationery, awesome room-bling and other irresistible products.",
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": "/ioi/logos/9acf23cc-bd32-4af8-9963-5c2ac4a05fea.png",
-   "logo": {
-    "src": "/ioi/logos/9acf23cc-bd32-4af8-9963-5c2ac4a05fea.png",
-    "w": 256,
-    "h": 118
-   },
-   "photo": null,
-   "hours": "10AM - 10PM",
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-g-7",
-   "poiId": "672b3cd35351052ffe16d894",
-   "unitNumber": "G-7",
-   "name": "Lush Fresh Handmade Cosmetics",
-   "category": "Beauty, Skincare & Perfumery",
-   "description": "Since establishing 24 years ago, Lush has been driven by innovation and its ethics. Creators of pioneering beauty products such as the fizzing bath bomb, shower jellies and solid shampoo bars, Lush places emphasis on fresh ingredients like organic fruits and vegetables. Lush fights tirelessly against animal testing and operates a thoroughly comprehensive Ethical Buying department, supporting Fair Trade and Community Trade initiatives. Lush leads the cosmetics industry in combating over-packaging by running public awareness campaigns and developing products that can be sold ‘naked’ to the consumer without any packaging. Fun fact: This is the first Lush Store that have a Party Area!",
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": "/ioi/logos/4eef74ea-2f53-4d20-95ee-d842b149826d.png",
-   "logo": {
-    "src": "/ioi/logos/4eef74ea-2f53-4d20-95ee-d842b149826d.png",
-    "w": 256,
-    "h": 55
-   },
-   "photo": null,
-   "hours": "10AM - 10PM",
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-g5-2",
-   "poiId": "672b2fd25351051c3ee4d9d0",
-   "unitNumber": "G5-2",
-   "name": "innisfree",
-   "category": "Beauty, Skincare & Perfumery",
-   "description": "Innisfree is a natural brand that shares the benefits of nature, from the pristine island of Jeju for healthy beauty and pursues an eco-friendly green life to preserve the balance of nature.",
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": "/ioi/logos/e0ccd873-3246-4d7b-b5d3-6fc33c45e11a.jpg",
-   "logo": {
-    "src": "/ioi/logos/e0ccd873-3246-4d7b-b5d3-6fc33c45e11a.jpg",
-    "w": 256,
-    "h": 217
-   },
-   "photo": null,
-   "hours": "10AM - 10PM",
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-g-4",
-   "poiId": "672b31655351051c3ee4ddab",
-   "unitNumber": "G-4",
-   "name": "Klinik Mediviron",
-   "category": "Clinic, Medical & Dental",
-   "description": "We are the Medical Clinic provide the below Service and Facilities - General Medical Consultation & Treatment, Pre-employment Medical Check-up, Health Screening (General Blood Test, Genetic Screening, Cancer Screening, Premarital Screening, Pap Smear Test), Rapid Test (Influenza Test, Dengue Test, Covid-19 RTK/PCR Test, Urine Drug & Pregnancy Test) and Blood Test (Full Blood Count), Sexually Transmitted Disease (Screening & Treatment), Minor Procedures (Toilet & Suturing/ Incision & Drainage), Occupational Health Services, Mental Health Assessment, Substance Addiction Consultation (Opiate Dependence), House Call / Onsite Emergency Response (Within IOI City Mall, Putrajaya only), Vaccinations (Children/Paediatrics , Umrah/Haji Vaccination, Typhoid, Hep A/B, Influenza and others)",
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": "/ioi/logos/4bfe4df9-3d10-422e-a561-5f6ec0067b6e.png",
-   "logo": {
-    "src": "/ioi/logos/4bfe4df9-3d10-422e-a561-5f6ec0067b6e.png",
-    "w": 256,
-    "h": 256
-   },
-   "photo": null,
-   "hours": "10AM - 10PM",
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-g-8b",
-   "poiId": "672b31725351051c3ee4ddcb",
-   "unitNumber": "G-8B",
-   "name": "Nike",
-   "category": "Ladies & Men Fashion",
-   "description": "Nike offers a wide range of innovative sportswear, footwear, and accessories for men, women, and kids. Designed for both performance and lifestyle, Nike combines comfort, quality, and iconic style for every athlete.",
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": "/ioi/logos/60c27937-1703-4584-8cd5-8e7071a1d06e.jpg",
-   "logo": {
-    "src": "/ioi/logos/60c27937-1703-4584-8cd5-8e7071a1d06e.jpg",
-    "w": 256,
-    "h": 187
-   },
-   "photo": null,
-   "hours": "10AM - 10PM",
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-g-10",
-   "poiId": "672b2fd05351051c3ee4d9c9",
-   "unitNumber": "G-10",
-   "name": "H&M",
-   "category": "Ladies & Men Fashion",
-   "description": "\"We are a design-driven, creative and responsible global fashion company. Around 104,000 employees worldwide work passionately to always exceed customer expectations. Founded in 1947, H&M is a global fashion brand and pioneer of design collaborations with style icons such as Karl Lagerfeld, Stella McCartney, Viktor & Rolf, Roberto Cavalli, Sonia Rykiel and Lanvin.\"",
-   "phone": "03-8953 9554",
-   "website": "https://www.hm.com/my/",
-   "tenantKey": null,
-   "thumb": "/ioi/logos/fbda94a3-b87b-491a-9819-c2c0fb8c2311.png",
-   "logo": {
-    "src": "/ioi/logos/fbda94a3-b87b-491a-9819-c2c0fb8c2311.png",
-    "w": 256,
-    "h": 176
-   },
-   "photo": {
-    "src": "/ioi/cards/8b742585-74f1-4058-999c-dcad17553282.jpg",
-    "w": 600,
-    "h": 400
-   },
-   "hours": "10AM - 10PM",
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-g11-3",
-   "poiId": "672b3d225351052ffe16d94b",
-   "unitNumber": "G11-3",
-   "name": "Uniqlo",
-   "category": "Ladies & Men Fashion",
-   "description": "Shop stylish and comfortable clothes for women, men, kids and babies. Browse fashionable, affordable, high quality basics that are perfect for every season with groundbreaking technology. Clothing are designed to make everyone’s life better. It is simple, high-quality, everyday clothing with a practical sense of beauty with ingenious details, and is thought through with life’s needs in mind, always evolving.",
-   "phone": "03-86836295",
-   "website": "http://www.uniqlo.com/my/",
-   "tenantKey": null,
-   "thumb": "/ioi/logos/b378dc62-a9b4-4ecd-b976-d9a68eb0d594.png",
-   "logo": {
-    "src": "/ioi/logos/b378dc62-a9b4-4ecd-b976-d9a68eb0d594.png",
-    "w": 256,
-    "h": 116
-   },
-   "photo": {
-    "src": "/ioi/cards/3d1820b0-9751-4da0-af2c-484131503bc5.jpg",
-    "w": 720,
-    "h": 450
-   },
-   "hours": "10AM - 10PM",
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-54575-36878-0",
+   "unitId": "ioi-g-61759-33463-0",
    "poiId": null,
-   "unitNumber": "G-54575_36878",
+   "unitNumber": "G-61759_33463",
    "name": "Unit ?",
    "category": "Details under review",
    "description": null,
@@ -14702,63 +14982,19 @@
    "floorLabel": "Ground"
   },
   {
-   "unitId": "ioi-g-kipling",
-   "poiId": "6892acf8535105b285e22066",
-   "unitNumber": "G-60329_33463",
-   "name": "Kipling",
-   "category": "Bag & Leather Goods",
-   "description": "KIPLING offers a wide range of stylish, lightweight and practical designer handbags, totes, backpacks, luggage, wallets, accessories & more.",
+   "unitId": "ioi-g-63503-37298-0",
+   "poiId": null,
+   "unitNumber": "G-63503_37298",
+   "name": "Unit ?",
+   "category": "Details under review",
+   "description": null,
    "phone": null,
    "website": null,
    "tenantKey": null,
-   "thumb": "/ioi/logos/d5d1daf8-f9c4-4e42-9355-29aa02bb22e4.png",
-   "logo": {
-    "src": "/ioi/logos/d5d1daf8-f9c4-4e42-9355-29aa02bb22e4.png",
-    "w": 256,
-    "h": 160
-   },
+   "thumb": null,
+   "logo": null,
    "photo": null,
    "hours": null,
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-g-16-17",
-   "poiId": "672b2d005351051c3ee4d8b2",
-   "unitNumber": "G-16&17",
-   "name": "MUJI 無印良品",
-   "category": "Home & Living",
-   "description": "MUJI, originally founded in Japan in 1980, offers a wide variety of good quality products including household goods, apparel and food. Mujirushi Ryohin, MUJI in Japanese, translates as “no-brand quality goods.”\n\nMUJI is based on three core principles, which remain unchange:\n\n1. Selection of materials\n\n2. Streamlining of processes\n\n3. Simplification of packages\n\nMUJI's products, born from an extremely rational manufacturing process, are succinct, but they are not in the minimalist style. That is, they are like empty vessels. Simplicity and emptiness yield the ultimate universality, embracing the feelings and thoughts of all people.",
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": "/ioi/logos/851b299b-d303-4912-aba2-ec5c270e4808.jpg",
-   "logo": {
-    "src": "/ioi/logos/851b299b-d303-4912-aba2-ec5c270e4808.jpg",
-    "w": 225,
-    "h": 225
-   },
-   "photo": null,
-   "hours": "10AM - 10PM",
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-g-239a",
-   "poiId": "672b311b5351051c3ee4dce8",
-   "unitNumber": "G-239A",
-   "name": "JD Sports",
-   "category": "Sports Wear",
-   "description": "Established in the year 1983 by John Wardle and David Makin, JD Sports has long been established as the leading UK specialist retailer of fashionable branded, sports and casual wear.\n\nWhat started as a single shop in Bury, England has now expanded across the UK, and by 1996, JD has opened a total of 56 stores. By 2011, JD has dominated most of the EU, primarily in Germany, Ireland, France, Netherlands and Spain, with Denmark and Sweden to follow suit. At this moment in time, JD was already regarded as the most innovative visual merchandiser of sportswear with the best and most exclusive stylish range.",
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": "/ioi/logos/d578bdda-3f97-4440-b7d0-24d94138c629.png",
-   "logo": {
-    "src": "/ioi/logos/d578bdda-3f97-4440-b7d0-24d94138c629.png",
-    "w": 256,
-    "h": 256
-   },
-   "photo": null,
-   "hours": "10AM - 10PM",
    "floorLabel": "Ground"
   },
   {
@@ -15355,25 +15591,9 @@
    "floorLabel": "Ground"
   },
   {
-   "unitId": "ioi-g-61268-31415-0",
+   "unitId": "ioi-g-61278-31380-0",
    "poiId": null,
-   "unitNumber": "G-61268_31415",
-   "name": "Unit ?",
-   "category": "Details under review",
-   "description": null,
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": null,
-   "logo": null,
-   "photo": null,
-   "hours": null,
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-57535-31415-0",
-   "poiId": null,
-   "unitNumber": "G-57535_31415",
+   "unitNumber": "G-61278_31380",
    "name": "Unit ?",
    "category": "Details under review",
    "description": null,
@@ -15401,236 +15621,6 @@
    "logo": null,
    "photo": null,
    "hours": null,
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-pokok",
-   "poiId": "672b3d725351052ffe16da08",
-   "unitNumber": "G-63458_21558",
-   "name": "POKOK",
-   "category": "Café & Restaurant",
-   "description": "Indulge in your food cravings and turn your daydreams into reality with Pokok! Come experience an array of delectable dishes that will tantalize your taste buds.",
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": "/ioi/logos/18d84fa5-9b3e-4584-934d-ea25e05185c1.jpg",
-   "logo": {
-    "src": "/ioi/logos/18d84fa5-9b3e-4584-934d-ea25e05185c1.jpg",
-    "w": 256,
-    "h": 256
-   },
-   "photo": null,
-   "hours": "10AM - 10PM",
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-g-26",
-   "poiId": "672b3d1f5351052ffe16d947",
-   "unitNumber": "G-26",
-   "name": "K Fry Urban Korean",
-   "category": "Café & Restaurant",
-   "description": "Our chicken are delivered FRESH DAILY, never frozen, ONLY CHILLED. Using a unique Korean Double Frying Method, our well marinated Chicken are fried to JUICY, CRISPY PERFECTION! Try it in all the 7 different flavours including Korean favourites, Spicy Yangnyeom, Soya Garlic and Honey Butter!",
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": "/ioi/logos/5cad2b24-79ba-47a6-a2af-23db9f8eee69.jpg",
-   "logo": {
-    "src": "/ioi/logos/5cad2b24-79ba-47a6-a2af-23db9f8eee69.jpg",
-    "w": 256,
-    "h": 256
-   },
-   "photo": null,
-   "hours": "10AM - 10PM",
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-59444-22290-0",
-   "poiId": null,
-   "unitNumber": "G-59444_22290",
-   "name": "Unit ?",
-   "category": "Details under review",
-   "description": null,
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": null,
-   "logo": null,
-   "photo": null,
-   "hours": null,
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-g-236",
-   "poiId": "69e1d6ad5351054b1d1ffd0c",
-   "unitNumber": "G-236",
-   "name": "Calvin Klein",
-   "category": "Ladies Fashion",
-   "description": "Calvin Klein is one of the world’s most iconic designer brands, with a provocative modern aesthetic. Calvin Klein offers cutting-edge design, exceptional fit and superior quality, making it the brand of choice for men and women who want sexy, fashionable, and comfortable clothing. The range in store includes men’s and women’s underwear, performance wear, jeans and casual wear.",
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": "/ioi/logos/e4e530a1-85c9-44a0-8dd8-d80b95a77b5b.jpg",
-   "logo": {
-    "src": "/ioi/logos/e4e530a1-85c9-44a0-8dd8-d80b95a77b5b.jpg",
-    "w": 256,
-    "h": 256
-   },
-   "photo": null,
-   "hours": null,
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-g-237",
-   "poiId": "6a4be0b5535105480489b54f",
-   "unitNumber": "G-237",
-   "name": "Foot Locker",
-   "category": "Sports Wear",
-   "description": "Foot Locker is the world’s leading athletic shoe and apparel retailer and this globally recognised brand is easily accessible to you at Chadstone’s Lower Ground level, near the car park F. The brand has been in business for over four decades now and over these years, it has become the byword for exclusive sports-inspired footwear. When the brand first opened its doors to customers, way back in 1974, there weren't many options available to choose from in the range of comprehensive sneakers. In fact, the only models available were tennis, running and basketball sneakers. It was Foot Locker that took the first step forward in introducing a whole range of athletic footwear to the world. The brand has a comprehensive collection of classic footwear and exclusives, which makes it the perfect destination for hard-core athletes, beginner exercisers and pros, too. They stock footwear for both men and women and cater to individuals of all ages, with shoes right from infant size to adult. Foot Locker has developed partnerships with top-rated partners in the athletic shoes arena and this helps them bring to their stores the latest collections from all the top brands in the world including Adidas, Puma, Basics, Nike, Converse, Reebok and more. The best thing about shopping at Foot Locker is that every single product they offer is tested and proven to be of the highest quality in terms of performance, durability, strength, comfort and fit. You will also find branded athletic clothing and accessories like caps and backpacks right here at the store to stock your training kit with premium quality products.",
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": "/ioi/logos/76078425-a72b-4b74-baa7-b2ef02843485.png",
-   "logo": {
-    "src": "/ioi/logos/76078425-a72b-4b74-baa7-b2ef02843485.png",
-    "w": 256,
-    "h": 164
-   },
-   "photo": null,
-   "hours": null,
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-ge202-2",
-   "poiId": "6a759dda53510529d62e896d",
-   "unitNumber": "GE202-2",
-   "name": "Giraffe Cafe",
-   "category": "Food & Beverages",
-   "comingSoon": true,
-   "description": null,
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": null,
-   "logo": null,
-   "photo": null,
-   "hours": null,
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-g-23",
-   "poiId": "672b2d5b5351051c3ee4d98e",
-   "unitNumber": "G-23",
-   "name": "Barry Smith",
-   "category": "Footwear",
-   "description": "Quality is our culture and we strive for excellence in our products and services. Total satisfaction of our customer is our ultimate success! Travel light, travel smart!",
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": "/ioi/logos/ef2f78d7-1e58-4ec2-bfc4-d16ecd5d3b11.png",
-   "logo": {
-    "src": "/ioi/logos/ef2f78d7-1e58-4ec2-bfc4-d16ecd5d3b11.png",
-    "w": 256,
-    "h": 256
-   },
-   "photo": null,
-   "hours": "10AM - 10PM",
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-g-22",
-   "poiId": "69859b4f53510502c6da32d6",
-   "unitNumber": "G-22",
-   "name": "MS. READ",
-   "category": "Fashion",
-   "description": "MS. READ began in 1997, founded by Helen Read as a fashion brand offering stylish, well-fitted and quality clothing to fulfil the style needs of women sizes UK12 to UK24. MS. READ upholds a commitment to curvy women looking for trendy everyday wear that are tailored-to-fit. We want her to effortlessly shine for every occasion, from the office to the gym and even on those special nights out.\n\nThe MS. READ woman is confident, passionate, real and uninhibited - and we are driven to inspire and connect with her, to make her look and feel great about the clothes she wear.",
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": "/ioi/logos/b6acaa30-a240-41f6-9e73-5c23d52dfc77.png",
-   "logo": {
-    "src": "/ioi/logos/b6acaa30-a240-41f6-9e73-5c23d52dfc77.png",
-    "w": 256,
-    "h": 256
-   },
-   "photo": null,
-   "hours": null,
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-g20-2",
-   "poiId": "69859b7d53510502c6da32d7",
-   "unitNumber": "G20-2",
-   "name": "HLA Concept Store",
-   "category": "Fashion",
-   "description": "HLA is an international retail chain brand for one-stop self-option men’s wear. HLA always holds that, fashion is necessary for daily life. HLA devoted itself to providing fashionable design, high-quality products and excellent shopping experience for men all over the world. It closely follows the global popular fashion elements, so as to make light-fashion high-quality products that meet with taste and preference of people at large.",
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": "/ioi/logos/b498ce59-e68e-418f-bbfd-f1b12a359703.jpg",
-   "logo": {
-    "src": "/ioi/logos/b498ce59-e68e-418f-bbfd-f1b12a359703.jpg",
-    "w": 256,
-    "h": 256
-   },
-   "photo": null,
-   "hours": null,
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-lacoste",
-   "poiId": "69859b8c53510502c6da32d8",
-   "unitNumber": "G-59601_29160",
-   "name": "Lacoste",
-   "category": "Accessories",
-   "description": "LACOSTE is a lifestyle brand combining both elegance and casualness. The famous crocodile logo embodies the true style of tennis champion René Lacoste, the company’s founder. LACOSTE offers a range of premium, sport inspired apparel and footwear collections for men, women and children, including the famous L.12.12 polo shirt. www.lacoste.com.au",
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": "/ioi/logos/20a3549d-614b-47f2-ba5a-fd4a39abb95c.png",
-   "logo": {
-    "src": "/ioi/logos/20a3549d-614b-47f2-ba5a-fd4a39abb95c.png",
-    "w": 256,
-    "h": 141
-   },
-   "photo": null,
-   "hours": null,
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-60558-28235-0",
-   "poiId": "698d8b6353510502c6da3a75",
-   "unitNumber": "G-60558_28235",
-   "name": "New shop",
-   "category": "No Category",
-   "comingSoon": true,
-   "description": null,
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": null,
-   "logo": null,
-   "photo": null,
-   "hours": null,
-   "floorLabel": "Ground"
-  },
-  {
-   "unitId": "ioi-g-g-238",
-   "poiId": "672b3df05351052ffe16db3c",
-   "unitNumber": "G-238",
-   "name": "Optometris Anggun",
-   "category": "Optical & Eyewear",
-   "description": "Optometris Anggun ialah destinasi persinggahan untuk cermin mata berkelas yang diadun dengan keanggunan. Ia dibina di bawah konsep penyelaman dalam budaya seni estetika Melayu dengan sentuhan kesederhanaan. Tawaran perkhidmatan pemeriksaan penglihatan lengkap bersulamkan peralatan berteknologi terkini tersedia di Optometris Anggun.",
-   "phone": null,
-   "website": null,
-   "tenantKey": null,
-   "thumb": "/ioi/logos/e1836f74-1bff-4e3f-a00e-17a4b715a49e.png",
-   "logo": {
-    "src": "/ioi/logos/e1836f74-1bff-4e3f-a00e-17a4b715a49e.png",
-    "w": 256,
-    "h": 256
-   },
-   "photo": null,
-   "hours": "10AM - 10PM",
    "floorLabel": "Ground"
   },
   {
@@ -15942,7 +15932,11 @@
     "w": 256,
     "h": 256
    },
-   "photo": null,
+   "photo": {
+    "src": "/ioi/cards/ab8d6681-28f0-45e0-8ec4-2b5b2568254a.jpg",
+    "w": 720,
+    "h": 450
+   },
    "hours": "10AM - 10PM",
    "floorLabel": "Ground"
   },
