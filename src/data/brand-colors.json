@@ -5,15 +5,15 @@
  },
  "ioi-1-at-3": {
   "accent": null,
-  "primary": "#b29a82"
+  "primary": "#a38669"
  },
  "ioi-1-at-4": {
   "accent": null,
-  "primary": "#194380"
+  "primary": "#194381"
  },
  "ioi-1-at-6": {
   "accent": null,
-  "primary": "#facc3d"
+  "primary": "#fbcd3e"
  },
  "ioi-1-avenys": {
   "accent": null,
@@ -21,19 +21,19 @@
  },
  "ioi-1-cotton-on": {
   "accent": null,
-  "primary": "#b40838"
+  "primary": "#b40837"
  },
  "ioi-1-dc-by-nc-dcnc": {
   "accent": null,
   "primary": "#d7cfc4"
  },
  "ioi-1-east-india-company": {
-  "accent": "#82594d",
-  "primary": "#cecbc9"
+  "accent": "#815444",
+  "primary": "#e0e0e0"
  },
  "ioi-1-f-k1": {
-  "accent": "#2266ac",
-  "primary": "#dc5aa1"
+  "accent": "#1258a4",
+  "primary": "#dc59a1"
  },
  "ioi-1-f-k11": {
   "accent": null,
@@ -41,7 +41,7 @@
  },
  "ioi-1-f-k14": {
   "accent": null,
-  "primary": "#84c351"
+  "primary": "#83c350"
  },
  "ioi-1-f-k15": {
   "accent": null,
@@ -68,36 +68,36 @@
   "primary": "#000000"
  },
  "ioi-1-f-k3": {
-  "accent": "#c4212c",
+  "accent": "#c5202b",
   "primary": "#23734d"
  },
  "ioi-1-f-k4": {
   "accent": null,
-  "primary": "#9d5124"
+  "primary": "#9e5124"
  },
  "ioi-1-f-k4-12": {
   "accent": null,
-  "primary": "#9d5124"
+  "primary": "#9e5124"
  },
  "ioi-1-f-k5": {
-  "accent": "#ac876f",
+  "accent": "#9c7053",
   "primary": "#c8b0a0"
  },
  "ioi-1-f-k6": {
   "accent": null,
-  "primary": "#cccccc"
+  "primary": "#cdcdcd"
  },
  "ioi-1-f-k7": {
   "accent": null,
   "primary": "#f9951d"
  },
  "ioi-1-f-k8a": {
-  "accent": "#07aceb",
+  "accent": "#06aceb",
   "primary": "#d9f0fe"
  },
  "ioi-1-f-k8b": {
   "accent": null,
-  "primary": "#ed7d71"
+  "primary": "#ed7d70"
  },
  "ioi-1-f-k9": {
   "accent": null,
@@ -105,7 +105,7 @@
  },
  "ioi-1-l1-1-2": {
   "accent": null,
-  "primary": "#868686"
+  "primary": "#535353"
  },
  "ioi-1-l1-10a": {
   "accent": null,
@@ -132,15 +132,15 @@
   "primary": "#c3a78e"
  },
  "ioi-1-l1-13a": {
-  "accent": "#e4022e",
+  "accent": "#e5012e",
   "primary": "#1d1d1b"
  },
  "ioi-1-l1-13b": {
   "accent": null,
-  "primary": "#b00b3b"
+  "primary": "#b00a3b"
  },
  "ioi-1-l1-14a-14b": {
-  "accent": "#019d4c",
+  "accent": "#019e4c",
   "primary": "#3d2415"
  },
  "ioi-1-l1-14c-14d": {
@@ -149,10 +149,10 @@
  },
  "ioi-1-l1-15": {
   "accent": null,
-  "primary": "#c63b3e"
+  "primary": "#bb0609"
  },
  "ioi-1-l1-16-17": {
-  "accent": "#561015",
+  "accent": "#550f15",
   "primary": "#000000"
  },
  "ioi-1-l1-18": {
@@ -165,7 +165,7 @@
  },
  "ioi-1-l1-201": {
   "accent": null,
-  "primary": "#3b3b3c"
+  "primary": "#3a3a3c"
  },
  "ioi-1-l1-202": {
   "accent": null,
@@ -173,7 +173,7 @@
  },
  "ioi-1-l1-204": {
   "accent": null,
-  "primary": "#e0dfdf"
+  "primary": "#e1e0e0"
  },
  "ioi-1-l1-205": {
   "accent": null,
@@ -181,7 +181,7 @@
  },
  "ioi-1-l1-206": {
   "accent": null,
-  "primary": "#565354"
+  "primary": "#545152"
  },
  "ioi-1-l1-209": {
   "accent": null,
@@ -213,19 +213,19 @@
  },
  "ioi-1-l1-219": {
   "accent": null,
-  "primary": "#cececd"
+  "primary": "#ca9ba5"
  },
  "ioi-1-l1-221": {
-  "accent": "#a29371",
-  "primary": "#e0dcd0"
+  "accent": "#a39370",
+  "primary": "#cdc6b6"
  },
  "ioi-1-l1-222": {
   "accent": null,
-  "primary": "#e1d284"
+  "primary": "#e1d183"
  },
  "ioi-1-l1-225": {
   "accent": null,
-  "primary": "#e2c688"
+  "primary": "#e1c588"
  },
  "ioi-1-l1-226-227": {
   "accent": null,
@@ -253,7 +253,7 @@
  },
  "ioi-1-l1-234": {
   "accent": null,
-  "primary": "#1e2127"
+  "primary": "#1e2027"
  },
  "ioi-1-l1-235": {
   "accent": "#40693b",
@@ -269,42 +269,42 @@
  },
  "ioi-1-l1-237": {
   "accent": null,
-  "primary": "#d0cec9"
+  "primary": "#d0cdc9"
  },
  "ioi-1-l1-238": {
   "accent": null,
-  "primary": "#262128"
+  "primary": "#252027"
  },
  "ioi-1-l1-239": {
   "accent": null,
-  "primary": "#999999"
+  "primary": "#878787"
  },
  "ioi-1-l1-24-25": {
-  "accent": "#c92e12",
+  "accent": "#b32a11",
   "primary": "#080c0d"
  },
  "ioi-1-l1-240": {
   "accent": null,
-  "primary": "#e91e2b"
+  "primary": "#e91d2b"
  },
  "ioi-1-l1-241a-l1-241c": {
   "accent": null,
-  "primary": "#07a452"
+  "primary": "#06a351"
  },
  "ioi-1-l1-243": {
   "accent": null,
   "primary": "#5b6945"
  },
  "ioi-1-l1-244a": {
-  "accent": "#6cb254",
-  "primary": "#24206f"
+  "accent": "#6eb356",
+  "primary": "#24206e"
  },
  "ioi-1-l1-244b": {
   "accent": null,
   "primary": "#010000"
  },
  "ioi-1-l1-245": {
-  "accent": "#352b23",
+  "accent": "#3d332a",
   "primary": "#000000"
  },
  "ioi-1-l1-246": {
@@ -312,8 +312,8 @@
   "primary": "#000000"
  },
  "ioi-1-l1-247": {
-  "accent": "#f19ea2",
-  "primary": "#502072"
+  "accent": "#f19fa3",
+  "primary": "#4f2072"
  },
  "ioi-1-l1-26a": {
   "accent": null,
@@ -321,15 +321,15 @@
  },
  "ioi-1-l1-26b": {
   "accent": null,
-  "primary": "#050607"
+  "primary": "#040405"
  },
  "ioi-1-l1-27": {
   "accent": null,
-  "primary": "#de3c42"
+  "primary": "#de3c41"
  },
  "ioi-1-l1-28-29-30": {
   "accent": null,
-  "primary": "#f36822"
+  "primary": "#f46822"
  },
  "ioi-1-l1-2at-2": {
   "accent": null,
@@ -340,20 +340,20 @@
   "primary": "#e41c39"
  },
  "ioi-1-l1-31": {
-  "accent": "#6b9dd1",
+  "accent": "#6a9dd1",
   "primary": "#f6bd1c"
  },
  "ioi-1-l1-32": {
   "accent": null,
-  "primary": "#ad263b"
+  "primary": "#b23e51"
  },
  "ioi-1-l1-33": {
   "accent": null,
-  "primary": "#fcac2c"
+  "primary": "#fcac2d"
  },
  "ioi-1-l1-34-35-36": {
   "accent": null,
-  "primary": "#050607"
+  "primary": "#040506"
  },
  "ioi-1-l1-37-40": {
   "accent": null,
@@ -361,7 +361,7 @@
  },
  "ioi-1-l1-4": {
   "accent": null,
-  "primary": "#6c6c6c"
+  "primary": "#6c6b6b"
  },
  "ioi-1-l1-41": {
   "accent": null,
@@ -377,23 +377,23 @@
  },
  "ioi-1-l1-44": {
   "accent": null,
-  "primary": "#26384b"
+  "primary": "#27394c"
  },
  "ioi-1-l1-45-46": {
   "accent": null,
-  "primary": "#01427a"
+  "primary": "#01437a"
  },
  "ioi-1-l1-47": {
   "accent": null,
-  "primary": "#e89883"
+  "primary": "#e89782"
  },
  "ioi-1-l1-48-49": {
-  "accent": "#d33450",
-  "primary": "#1d407b"
+  "accent": "#d43550",
+  "primary": "#1e407b"
  },
  "ioi-1-l1-5": {
   "accent": null,
-  "primary": "#231f20"
+  "primary": "#241f20"
  },
  "ioi-1-l1-50": {
   "accent": null,
@@ -404,24 +404,24 @@
   "primary": "#0074cb"
  },
  "ioi-1-l1-52": {
-  "accent": "#e28caa",
+  "accent": "#d2577c",
   "primary": "#050505"
  },
  "ioi-1-l1-55": {
-  "accent": "#fdb726",
-  "primary": "#090b0c"
+  "accent": "#feb827",
+  "primary": "#080a0b"
  },
  "ioi-1-l1-56a-b": {
   "accent": "#e54038",
-  "primary": "#b5046f"
+  "primary": "#b5036e"
  },
  "ioi-1-l1-58": {
   "accent": null,
   "primary": "#fad407"
  },
  "ioi-1-l1-59": {
-  "accent": "#a1856d",
-  "primary": "#af9c8a"
+  "accent": "#a1866e",
+  "primary": "#ae9b8a"
  },
  "ioi-1-l1-6": {
   "accent": "#f98424",
@@ -429,19 +429,19 @@
  },
  "ioi-1-l1-60": {
   "accent": null,
-  "primary": "#6f246b"
+  "primary": "#6d226a"
  },
  "ioi-1-l1-61": {
   "accent": null,
   "primary": "#020202"
  },
  "ioi-1-l1-62a-62b": {
-  "accent": "#a26b7c",
+  "accent": "#ae7082",
   "primary": "#e2dddf"
  },
  "ioi-1-l1-63": {
-  "accent": "#e81356",
-  "primary": "#0962ad"
+  "accent": "#e81255",
+  "primary": "#0862ad"
  },
  "ioi-1-l1-64": {
   "accent": null,
@@ -457,18 +457,18 @@
  },
  "ioi-1-l1-67": {
   "accent": null,
-  "primary": "#9c999a"
+  "primary": "#9d9a9b"
  },
  "ioi-1-l1-68-69-70": {
-  "accent": "#502d1c",
-  "primary": "#fec60e"
+  "accent": "#4f2c1c",
+  "primary": "#ffc60e"
  },
  "ioi-1-l1-7": {
   "accent": null,
-  "primary": "#f2686e"
+  "primary": "#ec2029"
  },
  "ioi-1-l1-72": {
-  "accent": "#393994",
+  "accent": "#393995",
   "primary": "#030303"
  },
  "ioi-1-l1-73b": {
@@ -477,7 +477,7 @@
  },
  "ioi-1-l1-74": {
   "accent": null,
-  "primary": "#deded3"
+  "primary": "#deddd3"
  },
  "ioi-1-l1-75": {
   "accent": null,
@@ -496,8 +496,8 @@
   "primary": "#000000"
  },
  "ioi-1-l1-k202": {
-  "accent": "#991e21",
-  "primary": "#cee3be"
+  "accent": "#991f22",
+  "primary": "#cee4be"
  },
  "ioi-1-l1-k203": {
   "accent": null,
@@ -513,7 +513,7 @@
  },
  "ioi-1-l1-k206": {
   "accent": null,
-  "primary": "#1e1512"
+  "primary": "#1e1412"
  },
  "ioi-1-l120-2": {
   "accent": null,
@@ -528,20 +528,20 @@
   "primary": "#2c3d19"
  },
  "ioi-1-l1e205-207": {
-  "accent": "#da88b9",
-  "primary": "#e3b2cf"
+  "accent": "#da85b6",
+  "primary": "#e3b3d0"
  },
  "ioi-1-l1e208-212": {
-  "accent": "#416c3d",
-  "primary": "#f56f32"
+  "accent": "#3e593a",
+  "primary": "#f56f31"
  },
  "ioi-1-l1e213-214": {
-  "accent": "#3e3724",
+  "accent": "#3e3723",
   "primary": "#1f1f1e"
  },
  "ioi-1-l2-223-2": {
   "accent": null,
-  "primary": "#c99d6d"
+  "primary": "#d0ac83"
  },
  "ioi-1-lady-k": {
   "accent": null,
@@ -557,10 +557,10 @@
  },
  "ioi-1-panda-eyes": {
   "accent": null,
-  "primary": "#f6dd83"
+  "primary": "#f5de85"
  },
  "ioi-1-rest-n-go": {
-  "accent": "#face0d",
+  "accent": "#f9cf0d",
   "primary": "#3a190f"
  },
  "ioi-1-smart-master": {
@@ -568,12 +568,12 @@
   "primary": "#001441"
  },
  "ioi-2-at-5": {
-  "accent": "#fff800",
+  "accent": "#fef900",
   "primary": "#221f1f"
  },
  "ioi-2-at-6s": {
-  "accent": "#b5722a",
-  "primary": "#35994b"
+  "accent": "#b57229",
+  "primary": "#35994a"
  },
  "ioi-2-attic": {
   "accent": null,
@@ -588,39 +588,39 @@
   "primary": "#23338a"
  },
  "ioi-2-d21-r1": {
-  "accent": "#45a54f",
+  "accent": "#44a44e",
   "primary": "#cada3c"
  },
  "ioi-2-d21-r6": {
-  "accent": "#e52324",
+  "accent": "#e90809",
   "primary": "#060606"
  },
  "ioi-2-dreame": {
   "accent": null,
-  "primary": "#071122"
+  "primary": "#071121"
  },
  "ioi-2-fujifilm": {
   "accent": null,
-  "primary": "#e0e0e0"
+  "primary": "#e2e1e2"
  },
  "ioi-2-honor": {
   "accent": null,
   "primary": "#060606"
  },
  "ioi-2-huuk-barbershop": {
-  "accent": "#eb1c24",
-  "primary": "#f5e500"
+  "accent": "#ec1425",
+  "primary": "#f6e600"
  },
  "ioi-2-kfc": {
   "accent": null,
-  "primary": "#a3080c"
+  "primary": "#a3080b"
  },
  "ioi-2-kiddytopia": {
-  "accent": "#3a539e",
-  "primary": "#3fc2ca"
+  "accent": "#38519d",
+  "primary": "#3ec2ca"
  },
  "ioi-2-kiddytopia-kiddyride": {
-  "accent": "#dcaf84",
+  "accent": "#576c9e",
   "primary": "#3ec2c9"
  },
  "ioi-2-l2-1": {
@@ -637,11 +637,11 @@
  },
  "ioi-2-l2-12-13": {
   "accent": "#f6af2b",
-  "primary": "#2b2522"
+  "primary": "#2a2522"
  },
  "ioi-2-l2-14": {
-  "accent": "#dd8186",
-  "primary": "#cfb487"
+  "accent": "#ce5158",
+  "primary": "#cfb386"
  },
  "ioi-2-l2-17": {
   "accent": "#ed1c23",
@@ -649,11 +649,11 @@
  },
  "ioi-2-l2-19a-19b": {
   "accent": null,
-  "primary": "#010101"
+  "primary": "#000000"
  },
  "ioi-2-l2-2": {
   "accent": null,
-  "primary": "#030303"
+  "primary": "#020202"
  },
  "ioi-2-l2-201-203": {
   "accent": null,
@@ -673,7 +673,7 @@
  },
  "ioi-2-l2-211": {
   "accent": null,
-  "primary": "#cccccc"
+  "primary": "#545454"
  },
  "ioi-2-l2-213": {
   "accent": null,
@@ -689,15 +689,15 @@
  },
  "ioi-2-l2-218": {
   "accent": null,
-  "primary": "#584197"
+  "primary": "#584096"
  },
  "ioi-2-l2-219": {
-  "accent": "#e2b720",
+  "accent": "#e3b820",
   "primary": "#241e20"
  },
  "ioi-2-l2-22": {
-  "accent": "#07e5fb",
-  "primary": "#f5b4d2"
+  "accent": "#07e6fb",
+  "primary": "#f4a1c5"
  },
  "ioi-2-l2-220a": {
   "accent": null,
@@ -725,31 +725,31 @@
  },
  "ioi-2-l2-224": {
   "accent": null,
-  "primary": "#99b4d1"
+  "primary": "#99b4d0"
  },
  "ioi-2-l2-225": {
   "accent": null,
-  "primary": "#999999"
+  "primary": "#989898"
  },
  "ioi-2-l2-227b": {
-  "accent": "#89c457",
-  "primary": "#ed510b"
+  "accent": "#ec4d07",
+  "primary": "#89c457"
  },
  "ioi-2-l2-228": {
-  "accent": "#e81f26",
-  "primary": "#0a6db4"
+  "accent": "#ea141d",
+  "primary": "#086ab2"
  },
  "ioi-2-l2-232": {
-  "accent": "#fcce0a",
+  "accent": "#fdd00a",
   "primary": "#010150"
  },
  "ioi-2-l2-233": {
   "accent": null,
-  "primary": "#2c2c2c"
+  "primary": "#2b2b2b"
  },
  "ioi-2-l2-234": {
   "accent": null,
-  "primary": "#cbcbcb"
+  "primary": "#dfdede"
  },
  "ioi-2-l2-235b": {
   "accent": null,
@@ -761,43 +761,43 @@
  },
  "ioi-2-l2-236c": {
   "accent": null,
-  "primary": "#e82a53"
+  "primary": "#e52951"
  },
  "ioi-2-l2-237": {
   "accent": null,
-  "primary": "#b4b4b4"
+  "primary": "#b3b3b3"
  },
  "ioi-2-l2-238": {
   "accent": null,
   "primary": "#a91f2e"
  },
  "ioi-2-l2-239": {
-  "accent": "#388744",
-  "primary": "#53853d"
+  "accent": "#379244",
+  "primary": "#54853d"
  },
  "ioi-2-l2-24": {
-  "accent": "#ba5256",
-  "primary": "#e5c8c9"
+  "accent": null,
+  "primary": "#b85155"
  },
  "ioi-2-l2-240": {
   "accent": null,
   "primary": "#facb0e"
  },
  "ioi-2-l2-241": {
-  "accent": "#8492be",
-  "primary": "#201e1f"
+  "accent": null,
+  "primary": "#211f20"
  },
  "ioi-2-l2-25": {
   "accent": null,
-  "primary": "#b22a1c"
+  "primary": "#b32a1c"
  },
  "ioi-2-l2-26": {
-  "accent": "#b5202d",
+  "accent": "#c62331",
   "primary": "#f99523"
  },
  "ioi-2-l2-26a": {
   "accent": null,
-  "primary": "#f36b21"
+  "primary": "#f46b21"
  },
  "ioi-2-l2-27": {
   "accent": null,
@@ -808,8 +808,8 @@
   "primary": "#7cc142"
  },
  "ioi-2-l2-29a": {
-  "accent": "#ea1d24",
-  "primary": "#211d1e"
+  "accent": "#ec151d",
+  "primary": "#221e1f"
  },
  "ioi-2-l2-29b": {
   "accent": null,
@@ -824,16 +824,16 @@
   "primary": "#152868"
  },
  "ioi-2-l2-30-31": {
-  "accent": "#e4233b",
+  "accent": "#e4223a",
   "primary": "#aba14e"
  },
  "ioi-2-l2-32-37": {
   "accent": null,
-  "primary": "#44a592"
+  "primary": "#3d9f8c"
  },
  "ioi-2-l2-33": {
-  "accent": "#a0822a",
-  "primary": "#e51e25"
+  "accent": null,
+  "primary": "#e51d25"
  },
  "ioi-2-l2-34": {
   "accent": null,
@@ -841,26 +841,26 @@
  },
  "ioi-2-l2-35": {
   "accent": null,
-  "primary": "#1d3951"
+  "primary": "#1c3851"
  },
  "ioi-2-l2-36": {
   "accent": null,
-  "primary": "#fd6902"
+  "primary": "#fd6802"
  },
  "ioi-2-l2-38-39": {
-  "accent": "#cd706c",
-  "primary": "#110f10"
+  "accent": "#cb706b",
+  "primary": "#100e0f"
  },
  "ioi-2-l2-4": {
-  "accent": "#02a0df",
-  "primary": "#514244"
+  "accent": "#ed7e1e",
+  "primary": "#514345"
  },
  "ioi-2-l2-40-41": {
   "accent": null,
   "primary": "#0d27aa"
  },
  "ioi-2-l2-42": {
-  "accent": "#1ee700",
+  "accent": "#1ee800",
   "primary": "#293997"
  },
  "ioi-2-l2-43-44": {
@@ -868,12 +868,12 @@
   "primary": "#c41230"
  },
  "ioi-2-l2-46": {
-  "accent": "#fcf900",
+  "accent": "#fcfb00",
   "primary": "#ff0000"
  },
  "ioi-2-l2-47": {
-  "accent": "#0154dc",
-  "primary": "#ca0506"
+  "accent": "#0154dd",
+  "primary": "#cb0404"
  },
  "ioi-2-l2-48": {
   "accent": null,
@@ -881,7 +881,7 @@
  },
  "ioi-2-l2-49": {
   "accent": null,
-  "primary": "#cccccc"
+  "primary": "#555555"
  },
  "ioi-2-l2-5": {
   "accent": null,
@@ -889,11 +889,11 @@
  },
  "ioi-2-l2-50": {
   "accent": null,
-  "primary": "#070707"
+  "primary": "#060606"
  },
  "ioi-2-l2-51": {
   "accent": null,
-  "primary": "#f99d26"
+  "primary": "#f99d25"
  },
  "ioi-2-l2-52": {
   "accent": null,
@@ -901,34 +901,34 @@
  },
  "ioi-2-l2-53": {
   "accent": null,
-  "primary": "#3cacda"
+  "primary": "#9cd3e3"
  },
  "ioi-2-l2-54": {
-  "accent": "#1fb6d4",
-  "primary": "#ec3b6a"
+  "accent": "#1fb5d3",
+  "primary": "#eb3a69"
  },
  "ioi-2-l2-55": {
   "accent": null,
   "primary": "#cf023a"
  },
  "ioi-2-l2-56": {
-  "accent": "#82ccc9",
-  "primary": "#cbcbcb"
+  "accent": "#82ccc8",
+  "primary": "#cbcaca"
  },
  "ioi-2-l2-57": {
-  "accent": "#84d3ce",
-  "primary": "#b4e5e1"
+  "accent": null,
+  "primary": "#83d2cc"
  },
  "ioi-2-l2-58": {
-  "accent": "#9a8452",
-  "primary": "#e1ddcc"
+  "accent": "#ae9a6e",
+  "primary": "#e2decd"
  },
  "ioi-2-l2-59": {
   "accent": null,
   "primary": "#593f98"
  },
  "ioi-2-l2-6-7": {
-  "accent": "#573821",
+  "accent": "#583a22",
   "primary": "#241e20"
  },
  "ioi-2-l2-60": {
@@ -936,8 +936,8 @@
   "primary": "#d6b056"
  },
  "ioi-2-l2-61a-b": {
-  "accent": "#9fe0f7",
-  "primary": "#070707"
+  "accent": "#9ddff7",
+  "primary": "#060606"
  },
  "ioi-2-l2-61c": {
   "accent": null,
@@ -945,11 +945,11 @@
  },
  "ioi-2-l2-62": {
   "accent": null,
-  "primary": "#0688cc"
+  "primary": "#0588cd"
  },
  "ioi-2-l2-63": {
   "accent": null,
-  "primary": "#045198"
+  "primary": "#045098"
  },
  "ioi-2-l2-64": {
   "accent": "#fee708",
@@ -957,23 +957,23 @@
  },
  "ioi-2-l2-65-66": {
   "accent": null,
-  "primary": "#008b56"
+  "primary": "#008c56"
  },
  "ioi-2-l2-67-68": {
   "accent": null,
-  "primary": "#ec3927"
+  "primary": "#ec3725"
  },
  "ioi-2-l2-69": {
-  "accent": "#e81e26",
-  "primary": "#040303"
+  "accent": "#e71d25",
+  "primary": "#030303"
  },
  "ioi-2-l2-70a": {
   "accent": null,
-  "primary": "#cbcbcb"
+  "primary": "#cacaca"
  },
  "ioi-2-l2-70b": {
-  "accent": "#1bb2e8",
-  "primary": "#500607"
+  "accent": "#1bb2e9",
+  "primary": "#500707"
  },
  "ioi-2-l2-8": {
   "accent": null,
@@ -985,7 +985,7 @@
  },
  "ioi-2-l2-at-3": {
   "accent": null,
-  "primary": "#b29a82"
+  "primary": "#a38669"
  },
  "ioi-2-l2-k1b": {
   "accent": null,
@@ -993,11 +993,11 @@
  },
  "ioi-2-l2-k203": {
   "accent": null,
-  "primary": "#ac966c"
+  "primary": "#ac966b"
  },
  "ioi-2-l2-k204": {
-  "accent": "#70823c",
-  "primary": "#070707"
+  "accent": "#6e7d3e",
+  "primary": "#060606"
  },
  "ioi-2-l2-k206": {
   "accent": "#04b1e1",
@@ -1008,12 +1008,12 @@
   "primary": "#572270"
  },
  "ioi-2-montigo-cosmic-cookware": {
-  "accent": "#12bed6",
+  "accent": "#11bed6",
   "primary": "#111b4e"
  },
  "ioi-2-oh-some": {
   "accent": null,
-  "primary": "#fec52b"
+  "primary": "#fdc52a"
  },
  "ioi-2-poney": {
   "accent": null,
@@ -1021,7 +1021,7 @@
  },
  "ioi-2-pop-mart": {
   "accent": null,
-  "primary": "#e3011f"
+  "primary": "#e4011e"
  },
  "ioi-2-s-k07": {
   "accent": null,
@@ -1041,11 +1041,11 @@
  },
  "ioi-2-s-k18": {
   "accent": null,
-  "primary": "#030706"
+  "primary": "#030705"
  },
  "ioi-2-s-k1a": {
   "accent": null,
-  "primary": "#050303"
+  "primary": "#040303"
  },
  "ioi-2-s-k2a": {
   "accent": "#fecc13",
@@ -1060,16 +1060,16 @@
   "primary": "#ffd216"
  },
  "ioi-2-s-k4": {
-  "accent": "#e92336",
+  "accent": "#e92235",
   "primary": "#fcb331"
  },
  "ioi-2-s-k6": {
   "accent": "#642a8c",
-  "primary": "#242123"
+  "primary": "#242224"
  },
  "ioi-2-s-k8": {
-  "accent": "#d449af",
-  "primary": "#081067"
+  "accent": "#d248ae",
+  "primary": "#070f67"
  },
  "ioi-2-umobile": {
   "accent": null,
@@ -1081,7 +1081,7 @@
  },
  "ioi-2-yogurt-planet": {
   "accent": null,
-  "primary": "#cada11"
+  "primary": "#cada10"
  },
  "ioi-2-zte-nubia": {
   "accent": "#c95966",
@@ -1092,20 +1092,20 @@
   "primary": "#fcb01b"
  },
  "ioi-3-2at-5": {
-  "accent": "#fff800",
+  "accent": "#fef900",
   "primary": "#221f1f"
  },
  "ioi-3-aeon-credit-service": {
-  "accent": "#fcab1b",
+  "accent": "#fcab1c",
   "primary": "#4c5bab"
  },
  "ioi-3-l3-201": {
-  "accent": "#0e4092",
+  "accent": "#083a8c",
   "primary": "#e34d0d"
  },
  "ioi-3-l3-202": {
-  "accent": "#f70909",
-  "primary": "#4fa036"
+  "accent": "#f70808",
+  "primary": "#50a136"
  },
  "ioi-3-l3-203": {
   "accent": null,
@@ -1116,8 +1116,8 @@
   "primary": "#283151"
  },
  "ioi-3-l3-205-206": {
-  "accent": "#1e9535",
-  "primary": "#094f9f"
+  "accent": "#1e9434",
+  "primary": "#084d9e"
  },
  "ioi-3-l3-209": {
   "accent": "#d41325",
@@ -1129,15 +1129,15 @@
  },
  "ioi-3-l3-211": {
   "accent": null,
-  "primary": "#fcc502"
+  "primary": "#fcc402"
  },
  "ioi-3-l3-213-215": {
-  "accent": "#e78586",
-  "primary": "#d0bc6b"
+  "accent": "#e68385",
+  "primary": "#d0bb6a"
  },
  "ioi-3-l3-216": {
   "accent": null,
-  "primary": "#ce5485"
+  "primary": "#cc5383"
  },
  "ioi-3-l3-219": {
   "accent": null,
@@ -1145,7 +1145,7 @@
  },
  "ioi-3-l3-220": {
   "accent": null,
-  "primary": "#ed6d6c"
+  "primary": "#ec6c6a"
  },
  "ioi-3-l3-221": {
   "accent": null,
@@ -1156,7 +1156,7 @@
   "primary": "#fd0183"
  },
  "ioi-3-l3-223-224": {
-  "accent": "#cbce00",
+  "accent": "#cccf00",
   "primary": "#026526"
  },
  "ioi-3-l3-225": {
@@ -1165,11 +1165,11 @@
  },
  "ioi-3-l3-226": {
   "accent": null,
-  "primary": "#0ea2dd"
+  "primary": "#0ca1dc"
  },
  "ioi-3-l3-227-229": {
   "accent": null,
-  "primary": "#010101"
+  "primary": "#000000"
  },
  "ioi-3-l3-230": {
   "accent": null,
@@ -1177,7 +1177,7 @@
  },
  "ioi-3-l3-232a-b": {
   "accent": "#f7e481",
-  "primary": "#0101fd"
+  "primary": "#0000fd"
  },
  "ioi-3-l3-233-234": {
   "accent": null,
@@ -1203,17 +1203,21 @@
   "accent": null,
   "primary": "#c5161d"
  },
+ "ioi-3-lg-k203": {
+  "accent": null,
+  "primary": "#22c922"
+ },
  "ioi-4-2at-10": {
   "accent": null,
-  "primary": "#f2a067"
+  "primary": "#f29858"
  },
  "ioi-4-l4-201": {
-  "accent": "#fa532d",
+  "accent": "#fa532c",
   "primary": "#000000"
  },
  "ioi-4-l4-202": {
   "accent": null,
-  "primary": "#ebf50e"
+  "primary": "#eaf40b"
  },
  "ioi-g-2at-8": {
   "accent": null,
@@ -1225,7 +1229,7 @@
  },
  "ioi-g-aigner": {
   "accent": null,
-  "primary": "#070707"
+  "primary": "#060606"
  },
  "ioi-g-aldo": {
   "accent": null,
@@ -1241,23 +1245,23 @@
  },
  "ioi-g-chj-jewellery": {
   "accent": null,
-  "primary": "#cccccc"
+  "primary": "#cccbcc"
  },
  "ioi-g-estee-lauder": {
   "accent": null,
-  "primary": "#060606"
+  "primary": "#050505"
  },
  "ioi-g-fresh": {
   "accent": null,
-  "primary": "#cccfd0"
+  "primary": "#cbcdcf"
  },
  "ioi-g-g-1": {
   "accent": null,
-  "primary": "#cbcfd1"
+  "primary": "#cbced0"
  },
  "ioi-g-g-10": {
   "accent": null,
-  "primary": "#ce071e"
+  "primary": "#cf071e"
  },
  "ioi-g-g-16-17": {
   "accent": null,
@@ -1293,15 +1297,11 @@
  },
  "ioi-g-g-213-214": {
   "accent": null,
-  "primary": "#dedfdf"
+  "primary": "#cecfcf"
  },
  "ioi-g-g-216": {
   "accent": null,
   "primary": "#031f34"
- },
- "ioi-g-g-22": {
-  "accent": null,
-  "primary": "#ff7f65"
  },
  "ioi-g-g-221": {
   "accent": null,
@@ -1321,7 +1321,7 @@
  },
  "ioi-g-g-226a": {
   "accent": null,
-  "primary": "#926d6e"
+  "primary": "#926e6f"
  },
  "ioi-g-g-228": {
   "accent": null,
@@ -1329,7 +1329,7 @@
  },
  "ioi-g-g-229a": {
   "accent": null,
-  "primary": "#b5b5b5"
+  "primary": "#b6b6b6"
  },
  "ioi-g-g-229c": {
   "accent": null,
@@ -1337,7 +1337,7 @@
  },
  "ioi-g-g-23": {
   "accent": null,
-  "primary": "#dfdfdf"
+  "primary": "#e0e0e0"
  },
  "ioi-g-g-231": {
   "accent": null,
@@ -1345,7 +1345,7 @@
  },
  "ioi-g-g-232": {
   "accent": null,
-  "primary": "#090708"
+  "primary": "#080607"
  },
  "ioi-g-g-233": {
   "accent": null,
@@ -1358,22 +1358,6 @@
  "ioi-g-g-235": {
   "accent": null,
   "primary": "#b3b2b2"
- },
- "ioi-g-g-236": {
-  "accent": null,
-  "primary": "#000000"
- },
- "ioi-g-g-237": {
-  "accent": null,
-  "primary": "#e82935"
- },
- "ioi-g-g-238": {
-  "accent": null,
-  "primary": "#83ccca"
- },
- "ioi-g-g-239a": {
-  "accent": null,
-  "primary": "#000000"
  },
  "ioi-g-g-239b-240": {
   "accent": "#be0b3c",
@@ -1388,15 +1372,15 @@
   "primary": "#a4925e"
  },
  "ioi-g-g-26": {
-  "accent": "#9e2327",
+  "accent": "#9e2226",
   "primary": "#010101"
  },
  "ioi-g-g-27": {
   "accent": null,
-  "primary": "#cbcbcb"
+  "primary": "#070707"
  },
  "ioi-g-g-28-29": {
-  "accent": "#cc9639",
+  "accent": "#cd9639",
   "primary": "#000000"
  },
  "ioi-g-g-2at-2": {
@@ -1405,10 +1389,10 @@
  },
  "ioi-g-g-33": {
   "accent": null,
-  "primary": "#01418b"
+  "primary": "#01408b"
  },
  "ioi-g-g-34": {
-  "accent": "#db6f82",
+  "accent": "#db6e81",
   "primary": "#262223"
  },
  "ioi-g-g-3a": {
@@ -1416,12 +1400,12 @@
   "primary": "#000000"
  },
  "ioi-g-g-3b": {
-  "accent": "#fc0c04",
+  "accent": "#fc0b04",
   "primary": "#000000"
  },
  "ioi-g-g-4": {
   "accent": "#6e97b6",
-  "primary": "#3c3b96"
+  "primary": "#3b3a96"
  },
  "ioi-g-g-42": {
   "accent": null,
@@ -1433,7 +1417,7 @@
  },
  "ioi-g-g-44": {
   "accent": null,
-  "primary": "#555555"
+  "primary": "#080808"
  },
  "ioi-g-g-45": {
   "accent": null,
@@ -1449,15 +1433,15 @@
  },
  "ioi-g-g-49": {
   "accent": null,
-  "primary": "#b5b5b5"
+  "primary": "#b4b4b4"
  },
  "ioi-g-g-50": {
   "accent": null,
-  "primary": "#cacaca"
+  "primary": "#cbcbcb"
  },
  "ioi-g-g-51": {
-  "accent": "#db203d",
-  "primary": "#050607"
+  "accent": "#db2340",
+  "primary": "#050507"
  },
  "ioi-g-g-52a": {
   "accent": null,
@@ -1465,19 +1449,19 @@
  },
  "ioi-g-g-52b-53a": {
   "accent": null,
-  "primary": "#6c6a6a"
+  "primary": "#6d6b6b"
  },
  "ioi-g-g-53b": {
   "accent": null,
-  "primary": "#555555"
+  "primary": "#535353"
  },
  "ioi-g-g-56": {
-  "accent": "#9d2b33",
-  "primary": "#cbcbcc"
+  "accent": "#9c292e",
+  "primary": "#cdcdcd"
  },
  "ioi-g-g-57": {
   "accent": null,
-  "primary": "#121210"
+  "primary": "#121211"
  },
  "ioi-g-g-57a": {
   "accent": null,
@@ -1485,7 +1469,7 @@
  },
  "ioi-g-g-58a": {
   "accent": null,
-  "primary": "#38b9af"
+  "primary": "#3ab9af"
  },
  "ioi-g-g-59": {
   "accent": null,
@@ -1505,14 +1489,14 @@
  },
  "ioi-g-g-68": {
   "accent": null,
-  "primary": "#1c3f6c"
+  "primary": "#143867"
  },
  "ioi-g-g-7": {
   "accent": null,
   "primary": "#010101"
  },
  "ioi-g-g-71-71": {
-  "accent": "#e74097",
+  "accent": "#e64097",
   "primary": "#035397"
  },
  "ioi-g-g-72": {
@@ -1525,18 +1509,18 @@
  },
  "ioi-g-g-73a": {
   "accent": null,
-  "primary": "#b2b2b1"
+  "primary": "#b3b3b3"
  },
  "ioi-g-g-73b": {
   "accent": null,
   "primary": "#7996a5"
  },
  "ioi-g-g-74a": {
-  "accent": "#38aa4c",
+  "accent": "#38ab4b",
   "primary": "#222021"
  },
  "ioi-g-g-74b": {
-  "accent": "#e62127",
+  "accent": "#e62027",
   "primary": "#030304"
  },
  "ioi-g-g-76": {
@@ -1545,15 +1529,15 @@
  },
  "ioi-g-g-77": {
   "accent": null,
-  "primary": "#e4010c"
+  "primary": "#e4010b"
  },
  "ioi-g-g-78a": {
   "accent": null,
   "primary": "#1d1d1b"
  },
  "ioi-g-g-79": {
-  "accent": "#5a3c22",
-  "primary": "#6accf4"
+  "accent": "#57381e",
+  "primary": "#69ccf4"
  },
  "ioi-g-g-8a": {
   "accent": null,
@@ -1595,10 +1579,6 @@
   "accent": null,
   "primary": "#e52129"
  },
- "ioi-g-g20-2": {
-  "accent": null,
-  "primary": "#011667"
- },
  "ioi-g-g30-5": {
   "accent": null,
   "primary": "#000000"
@@ -1609,7 +1589,7 @@
  },
  "ioi-g-g5-2": {
   "accent": null,
-  "primary": "#52690e"
+  "primary": "#52680d"
  },
  "ioi-g-ge-1": {
   "accent": "#e9db7e",
@@ -1628,20 +1608,20 @@
   "primary": "#c79d54"
  },
  "ioi-g-ge-15": {
-  "accent": "#2983c6",
-  "primary": "#fbb620"
+  "accent": "#2883c6",
+  "primary": "#fab620"
  },
  "ioi-g-ge-16": {
-  "accent": "#a4d361",
-  "primary": "#5d419a"
+  "accent": "#a1cf5f",
+  "primary": "#5d409a"
  },
  "ioi-g-ge-17": {
   "accent": null,
-  "primary": "#e40011"
+  "primary": "#e50011"
  },
  "ioi-g-ge-18": {
-  "accent": "#ce2a3c",
-  "primary": "#241f4f"
+  "accent": "#ce293b",
+  "primary": "#24204f"
  },
  "ioi-g-ge-19": {
   "accent": null,
@@ -1653,26 +1633,26 @@
  },
  "ioi-g-ge-203": {
   "accent": null,
-  "primary": "#b4b2b3"
+  "primary": "#b3b1b2"
  },
  "ioi-g-ge-204": {
-  "accent": "#c4ac87",
-  "primary": "#c7b69f"
+  "accent": "#c3ab84",
+  "primary": "#d3c6b1"
  },
  "ioi-g-ge-205": {
-  "accent": "#cf5811",
-  "primary": "#d0e1dc"
+  "accent": null,
+  "primary": "#cf570f"
  },
  "ioi-g-ge-206": {
   "accent": null,
-  "primary": "#d40607"
+  "primary": "#d40506"
  },
  "ioi-g-ge-209": {
   "accent": null,
   "primary": "#0021fa"
  },
  "ioi-g-ge-211-212": {
-  "accent": "#3c3924",
+  "accent": "#3c3a24",
   "primary": "#060807"
  },
  "ioi-g-ge-213-214": {
@@ -1681,27 +1661,31 @@
  },
  "ioi-g-ge-215": {
   "accent": null,
-  "primary": "#45411d"
+  "primary": "#45401d"
  },
  "ioi-g-ge-216": {
   "accent": null,
-  "primary": "#241f20"
+  "primary": "#241e20"
  },
  "ioi-g-ge-217-218": {
   "accent": null,
   "primary": "#000000"
  },
  "ioi-g-ge-244": {
-  "accent": "#c93a4e",
-  "primary": "#cdcdcd"
+  "accent": "#c62a40",
+  "primary": "#cccdcc"
+ },
+ "ioi-g-ge-3a": {
+  "accent": null,
+  "primary": "#f55b36"
  },
  "ioi-g-ge-3b": {
-  "accent": "#e7cb89",
-  "primary": "#f6eace"
+  "accent": "#e7cf9b",
+  "primary": "#f5e9cd"
  },
  "ioi-g-ge-6": {
   "accent": null,
-  "primary": "#136537"
+  "primary": "#136437"
  },
  "ioi-g-ge-7": {
   "accent": "#4d8c1d",
@@ -1712,12 +1696,12 @@
   "primary": "#126042"
  },
  "ioi-g-ge9-2": {
-  "accent": null,
-  "primary": "#967e6a"
+  "accent": "#8b705b",
+  "primary": "#d2cec7"
  },
  "ioi-g-gl1-246": {
   "accent": null,
-  "primary": "#999999"
+  "primary": "#9a9a9a"
  },
  "ioi-g-gl1-247": {
   "accent": null,
@@ -1726,10 +1710,6 @@
  "ioi-g-kipling": {
   "accent": null,
   "primary": "#262528"
- },
- "ioi-g-lacoste": {
-  "accent": "#413527",
-  "primary": "#004526"
  },
  "ioi-g-lilanz": {
   "accent": null,
@@ -1741,7 +1721,7 @@
  },
  "ioi-g-molton-brown": {
   "accent": null,
-  "primary": "#cbcbcb"
+  "primary": "#cccbcb"
  },
  "ioi-g-nars": {
   "accent": null,
@@ -1765,7 +1745,7 @@
  },
  "ioi-g-shiseido": {
   "accent": null,
-  "primary": "#b8352a"
+  "primary": "#b53328"
  },
  "ioi-g-sk-ii": {
   "accent": null,
@@ -1773,35 +1753,35 @@
  },
  "ioi-g-the-ordinary": {
   "accent": null,
-  "primary": "#1e1d1e"
+  "primary": "#1f1d1e"
  },
  "ioi-g-tom-ford": {
   "accent": null,
-  "primary": "#838182"
+  "primary": "#828080"
  },
  "ioi-g-victoria-s-secret": {
   "accent": null,
   "primary": "#ecb0c9"
  },
  "ioi-lg-airi-berry": {
-  "accent": "#d3ae83",
-  "primary": "#d52e27"
+  "accent": "#ddb880",
+  "primary": "#d42e27"
  },
  "ioi-lg-at-2": {
   "accent": "#cb8b37",
   "primary": "#0163ac"
  },
  "ioi-lg-bananabro": {
-  "accent": "#fae26f",
-  "primary": "#69a141"
+  "accent": "#f9e06c",
+  "primary": "#69a140"
  },
  "ioi-lg-banglo-289": {
   "accent": null,
-  "primary": "#dfdfdf"
+  "primary": "#e1e1e1"
  },
  "ioi-lg-beard-papa": {
-  "accent": "#676f99",
-  "primary": "#fdd601"
+  "accent": "#676e99",
+  "primary": "#fed601"
  },
  "ioi-lg-c-19k": {
   "accent": null,
@@ -1809,7 +1789,7 @@
  },
  "ioi-lg-columbia": {
   "accent": null,
-  "primary": "#54b3e1"
+  "primary": "#54b2e1"
  },
  "ioi-lg-converse": {
   "accent": null,
@@ -1833,11 +1813,11 @@
  },
  "ioi-lg-dotnuts": {
   "accent": null,
-  "primary": "#014b24"
+  "primary": "#004b24"
  },
  "ioi-lg-famous-amos": {
   "accent": "#09b1f2",
-  "primary": "#6c81b7"
+  "primary": "#6b80b6"
  },
  "ioi-lg-g-101": {
   "accent": null,
@@ -1849,11 +1829,11 @@
  },
  "ioi-lg-ipg-tower-1": {
   "accent": null,
-  "primary": "#212b82"
+  "primary": "#202a81"
  },
  "ioi-lg-ipg-tower-2": {
   "accent": null,
-  "primary": "#212b82"
+  "primary": "#202a81"
  },
  "ioi-lg-kakatoogo": {
   "accent": "#03b099",
@@ -1873,11 +1853,11 @@
  },
  "ioi-lg-lg-1": {
   "accent": null,
-  "primary": "#014c8e"
+  "primary": "#014b8e"
  },
  "ioi-lg-lg-10": {
   "accent": null,
-  "primary": "#030303"
+  "primary": "#010101"
  },
  "ioi-lg-lg-101b": {
   "accent": null,
@@ -1892,8 +1872,8 @@
   "primary": "#534135"
  },
  "ioi-lg-lg-104": {
-  "accent": "#6c402c",
-  "primary": "#626264"
+  "accent": "#6c3f2c",
+  "primary": "#616365"
  },
  "ioi-lg-lg-105": {
   "accent": null,
@@ -1901,11 +1881,11 @@
  },
  "ioi-lg-lg-106": {
   "accent": null,
-  "primary": "#8f226b"
+  "primary": "#93236e"
  },
  "ioi-lg-lg-107a": {
   "accent": null,
-  "primary": "#7c0d53"
+  "primary": "#7c0d54"
  },
  "ioi-lg-lg-107b": {
   "accent": null,
@@ -1913,7 +1893,7 @@
  },
  "ioi-lg-lg-12-14": {
   "accent": null,
-  "primary": "#e51836"
+  "primary": "#e51837"
  },
  "ioi-lg-lg-13-15": {
   "accent": "#f41108",
@@ -1921,7 +1901,7 @@
  },
  "ioi-lg-lg-16": {
   "accent": null,
-  "primary": "#e4001a"
+  "primary": "#e5001a"
  },
  "ioi-lg-lg-17b": {
   "accent": null,
@@ -1929,7 +1909,7 @@
  },
  "ioi-lg-lg-18": {
   "accent": "#e50411",
-  "primary": "#00675d"
+  "primary": "#00665d"
  },
  "ioi-lg-lg-2": {
   "accent": null,
@@ -1940,8 +1920,8 @@
   "primary": "#000000"
  },
  "ioi-lg-lg-201": {
-  "accent": "#3f381c",
-  "primary": "#231f20"
+  "accent": "#3e381c",
+  "primary": "#221e20"
  },
  "ioi-lg-lg-202": {
   "accent": null,
@@ -1949,7 +1929,7 @@
  },
  "ioi-lg-lg-203": {
   "accent": null,
-  "primary": "#cdcccc"
+  "primary": "#cdcdcd"
  },
  "ioi-lg-lg-204": {
   "accent": null,
@@ -1965,7 +1945,7 @@
  },
  "ioi-lg-lg-207": {
   "accent": null,
-  "primary": "#231f20"
+  "primary": "#231f1f"
  },
  "ioi-lg-lg-209": {
   "accent": null,
@@ -1973,7 +1953,7 @@
  },
  "ioi-lg-lg-210": {
   "accent": null,
-  "primary": "#565656"
+  "primary": "#b4b4b4"
  },
  "ioi-lg-lg-211": {
   "accent": null,
@@ -1984,15 +1964,15 @@
   "primary": "#8e236b"
  },
  "ioi-lg-lg-215": {
-  "accent": null,
-  "primary": "#7fc241"
+  "accent": "#7fc241",
+  "primary": "#565555"
  },
  "ioi-lg-lg-217-219": {
   "accent": null,
-  "primary": "#cecbca"
+  "primary": "#cecaca"
  },
  "ioi-lg-lg-218": {
-  "accent": "#00ac4f",
+  "accent": "#00ab4f",
   "primary": "#0096db"
  },
  "ioi-lg-lg-22": {
@@ -2012,8 +1992,8 @@
   "primary": "#029d97"
  },
  "ioi-lg-lg-224": {
-  "accent": "#f18729",
-  "primary": "#282526"
+  "accent": null,
+  "primary": "#f2882a"
  },
  "ioi-lg-lg-226": {
   "accent": null,
@@ -2024,7 +2004,7 @@
   "primary": "#c2531b"
  },
  "ioi-lg-lg-228": {
-  "accent": "#dfbe85",
+  "accent": "#debd85",
   "primary": "#d01f26"
  },
  "ioi-lg-lg-229": {
@@ -2032,36 +2012,36 @@
   "primary": "#221514"
  },
  "ioi-lg-lg-23": {
-  "accent": "#e61a38",
+  "accent": "#e51a39",
   "primary": "#000000"
  },
  "ioi-lg-lg-230": {
-  "accent": "#375940",
-  "primary": "#ac1f24"
+  "accent": "#37583f",
+  "primary": "#ac1e24"
  },
  "ioi-lg-lg-231": {
   "accent": null,
   "primary": "#107c42"
  },
  "ioi-lg-lg-232": {
-  "accent": "#53210d",
+  "accent": "#53210c",
   "primary": "#21361a"
  },
  "ioi-lg-lg-233": {
   "accent": null,
-  "primary": "#393939"
+  "primary": "#242424"
  },
  "ioi-lg-lg-234": {
   "accent": null,
-  "primary": "#cbcbcb"
+  "primary": "#070707"
  },
  "ioi-lg-lg-235": {
-  "accent": "#55c9d4",
+  "accent": "#55c9d5",
   "primary": "#f34e86"
  },
  "ioi-lg-lg-236": {
-  "accent": "#886956",
-  "primary": "#e1d2c5"
+  "accent": "#876956",
+  "primary": "#e2d2c5"
  },
  "ioi-lg-lg-237": {
   "accent": null,
@@ -2081,22 +2061,22 @@
  },
  "ioi-lg-lg-240": {
   "accent": null,
-  "primary": "#b72210"
+  "primary": "#b62210"
  },
  "ioi-lg-lg-242": {
   "accent": "#b3b239",
-  "primary": "#010101"
+  "primary": "#000001"
  },
  "ioi-lg-lg-244": {
-  "accent": "#a41324",
-  "primary": "#213a70"
+  "accent": "#a31325",
+  "primary": "#1f386f"
  },
  "ioi-lg-lg-245": {
   "accent": null,
   "primary": "#000000"
  },
  "ioi-lg-lg-246-247": {
-  "accent": "#69b189",
+  "accent": null,
   "primary": "#c7a072"
  },
  "ioi-lg-lg-246a": {
@@ -2117,27 +2097,27 @@
  },
  "ioi-lg-lg-251": {
   "accent": null,
-  "primary": "#b3b2b2"
+  "primary": "#b4b3b3"
  },
  "ioi-lg-lg-252": {
-  "accent": "#c9991f",
-  "primary": "#411d1d"
+  "accent": "#ca9a20",
+  "primary": "#401d1d"
  },
  "ioi-lg-lg-252a": {
   "accent": "#9e8540",
   "primary": "#1e2967"
  },
  "ioi-lg-lg-253": {
-  "accent": "#892c94",
-  "primary": "#b79a5a"
+  "accent": "#892b94",
+  "primary": "#b89a5a"
  },
  "ioi-lg-lg-254": {
   "accent": null,
-  "primary": "#d11e2c"
+  "primary": "#d01d2c"
  },
  "ioi-lg-lg-255": {
-  "accent": "#2266ac",
-  "primary": "#dc5aa1"
+  "accent": "#1258a4",
+  "primary": "#dc59a1"
  },
  "ioi-lg-lg-256": {
   "accent": null,
@@ -2145,10 +2125,10 @@
  },
  "ioi-lg-lg-256b": {
   "accent": null,
-  "primary": "#f4b56d"
+  "primary": "#f4b56e"
  },
  "ioi-lg-lg-256c": {
-  "accent": "#065541",
+  "accent": "#055441",
   "primary": "#fef700"
  },
  "ioi-lg-lg-257-259": {
@@ -2156,15 +2136,15 @@
   "primary": "#d61b22"
  },
  "ioi-lg-lg-258-260": {
-  "accent": "#2a3262",
-  "primary": "#e88153"
+  "accent": "#e56c4c",
+  "primary": "#f7c96a"
  },
  "ioi-lg-lg-26": {
   "accent": null,
-  "primary": "#b4b4b4"
+  "primary": "#b3b3b3"
  },
  "ioi-lg-lg-261": {
-  "accent": "#be1d2c",
+  "accent": "#be1d2b",
   "primary": "#fec923"
  },
  "ioi-lg-lg-262": {
@@ -2177,19 +2157,19 @@
  },
  "ioi-lg-lg-264-266": {
   "accent": null,
-  "primary": "#092e87"
+  "primary": "#082e86"
  },
  "ioi-lg-lg-267": {
   "accent": null,
   "primary": "#242122"
  },
  "ioi-lg-lg-268": {
-  "accent": "#874299",
+  "accent": "#87439a",
   "primary": "#010000"
  },
  "ioi-lg-lg-269": {
   "accent": null,
-  "primary": "#c9b26c"
+  "primary": "#c8b26c"
  },
  "ioi-lg-lg-27": {
   "accent": "#ed1b24",
@@ -2217,7 +2197,7 @@
  },
  "ioi-lg-lg-275": {
   "accent": null,
-  "primary": "#e0013b"
+  "primary": "#e0003b"
  },
  "ioi-lg-lg-276": {
   "accent": null,
@@ -2228,7 +2208,7 @@
   "primary": "#030303"
  },
  "ioi-lg-lg-278-279": {
-  "accent": "#e3d61d",
+  "accent": "#e2d41c",
   "primary": "#000000"
  },
  "ioi-lg-lg-28": {
@@ -2241,7 +2221,7 @@
  },
  "ioi-lg-lg-29b": {
   "accent": null,
-  "primary": "#22593e"
+  "primary": "#21573d"
  },
  "ioi-lg-lg-29c": {
   "accent": null,
@@ -2252,24 +2232,24 @@
   "primary": "#b41d8e"
  },
  "ioi-lg-lg-30": {
-  "accent": "#991e21",
-  "primary": "#cee3be"
+  "accent": "#991f22",
+  "primary": "#cee4be"
  },
  "ioi-lg-lg-30a": {
   "accent": null,
   "primary": "#bb9865"
  },
  "ioi-lg-lg-32a": {
-  "accent": "#1c439c",
-  "primary": "#fbcd53"
+  "accent": "#1c439d",
+  "primary": "#facd53"
  },
  "ioi-lg-lg-32b": {
   "accent": "#568a82",
   "primary": "#e1d1c8"
  },
  "ioi-lg-lg-33": {
-  "accent": "#e53e64",
-  "primary": "#595757"
+  "accent": "#e3355c",
+  "primary": "#545152"
  },
  "ioi-lg-lg-34c": {
   "accent": null,
@@ -2293,7 +2273,7 @@
  },
  "ioi-lg-lg-39": {
   "accent": null,
-  "primary": "#10a398"
+  "primary": "#4fa54e"
  },
  "ioi-lg-lg-3a": {
   "accent": null,
@@ -2312,35 +2292,35 @@
   "primary": "#62be4a"
  },
  "ioi-lg-lg-43": {
-  "accent": "#ec1e25",
-  "primary": "#b2b3b3"
+  "accent": "#eb1e25",
+  "primary": "#b3b3b3"
  },
  "ioi-lg-lg-44": {
-  "accent": "#3d2d67",
+  "accent": "#3c2d67",
   "primary": "#e84444"
  },
  "ioi-lg-lg-45": {
-  "accent": "#b2283a",
-  "primary": "#232223"
+  "accent": "#3f94ba",
+  "primary": "#222222"
  },
  "ioi-lg-lg-46": {
   "accent": "#e28286",
-  "primary": "#231f20"
+  "primary": "#221e1f"
  },
  "ioi-lg-lg-47": {
-  "accent": "#fdd003",
-  "primary": "#b00827"
+  "accent": "#fdd002",
+  "primary": "#af0827"
  },
  "ioi-lg-lg-48a": {
   "accent": null,
-  "primary": "#9c9a9a"
+  "primary": "#848382"
  },
  "ioi-lg-lg-48b": {
-  "accent": "#d05b39",
-  "primary": "#f2ad2d"
+  "accent": "#cf5838",
+  "primary": "#f2ae2d"
  },
  "ioi-lg-lg-49": {
-  "accent": "#fab906",
+  "accent": "#f9b907",
   "primary": "#f2edd0"
  },
  "ioi-lg-lg-5": {
@@ -2349,7 +2329,7 @@
  },
  "ioi-lg-lg-51": {
   "accent": null,
-  "primary": "#e98184"
+  "primary": "#e88183"
  },
  "ioi-lg-lg-52": {
   "accent": null,
@@ -2360,19 +2340,19 @@
   "primary": "#000000"
  },
  "ioi-lg-lg-54-56": {
-  "accent": "#b6cb3e",
-  "primary": "#ec1b24"
+  "accent": "#b5cb3d",
+  "primary": "#ec1c24"
  },
  "ioi-lg-lg-59": {
   "accent": null,
-  "primary": "#e2363b"
+  "primary": "#e4292c"
  },
  "ioi-lg-lg-6": {
   "accent": null,
   "primary": "#f10327"
  },
  "ioi-lg-lg-61": {
-  "accent": "#f9cc03",
+  "accent": "#facb03",
   "primary": "#b10f14"
  },
  "ioi-lg-lg-63": {
@@ -2384,27 +2364,27 @@
   "primary": "#c9143e"
  },
  "ioi-lg-lg-65": {
-  "accent": "#fe6d03",
-  "primary": "#eb0e28"
+  "accent": "#fe6d02",
+  "primary": "#ea0e28"
  },
  "ioi-lg-lg-65a": {
-  "accent": "#3f6635",
-  "primary": "#074324"
+  "accent": "#3f6534",
+  "primary": "#074224"
  },
  "ioi-lg-lg-66a": {
   "accent": null,
   "primary": "#00b08c"
  },
  "ioi-lg-lg-66b": {
-  "accent": "#ca6d1d",
-  "primary": "#9d070f"
+  "accent": "#c96e1d",
+  "primary": "#9c060e"
  },
  "ioi-lg-lg-67": {
   "accent": null,
   "primary": "#ed1c24"
  },
  "ioi-lg-lg-68": {
-  "accent": null,
+  "accent": "#f63a3c",
   "primary": "#01713e"
  },
  "ioi-lg-lg-69": {
@@ -2413,47 +2393,47 @@
  },
  "ioi-lg-lg-7": {
   "accent": null,
-  "primary": "#050565"
+  "primary": "#050564"
  },
  "ioi-lg-lg-70": {
-  "accent": "#552021",
+  "accent": "#531e1f",
   "primary": "#fdb454"
  },
  "ioi-lg-lg-72": {
-  "accent": "#00ac4f",
+  "accent": "#00ab4f",
   "primary": "#0096db"
  },
  "ioi-lg-lg-74a": {
   "accent": null,
-  "primary": "#231a17"
+  "primary": "#231a16"
  },
  "ioi-lg-lg-74b": {
   "accent": "#cc1289",
   "primary": "#c61d24"
  },
  "ioi-lg-lg-75": {
-  "accent": "#ca4365",
-  "primary": "#cccccc"
+  "accent": "#ce6985",
+  "primary": "#b3b3b3"
  },
  "ioi-lg-lg-76a": {
   "accent": null,
   "primary": "#374c21"
  },
  "ioi-lg-lg-78d": {
-  "accent": "#56b17d",
+  "accent": "#55b17d",
   "primary": "#242424"
  },
  "ioi-lg-lg-78e": {
   "accent": null,
-  "primary": "#553728"
+  "primary": "#543728"
  },
  "ioi-lg-lg-78f": {
   "accent": null,
   "primary": "#cbcbcb"
  },
  "ioi-lg-lg-79a": {
-  "accent": "#2a3262",
-  "primary": "#e88153"
+  "accent": "#e56c4c",
+  "primary": "#f7c96a"
  },
  "ioi-lg-lg-79b": {
   "accent": "#b2282c",
@@ -2468,24 +2448,24 @@
   "primary": "#080808"
  },
  "ioi-lg-lg-80": {
-  "accent": "#8bc3e9",
+  "accent": "#8cc4e9",
   "primary": "#231f20"
  },
  "ioi-lg-lg-80c": {
   "accent": null,
-  "primary": "#b7273a"
+  "primary": "#b62639"
  },
  "ioi-lg-lg-80d": {
-  "accent": "#ffc340",
+  "accent": "#ffc440",
   "primary": "#2ddcca"
  },
  "ioi-lg-lg-81-82a": {
   "accent": null,
-  "primary": "#033a65"
+  "primary": "#023a65"
  },
  "ioi-lg-lg-82b": {
   "accent": null,
-  "primary": "#116b9f"
+  "primary": "#116ba0"
  },
  "ioi-lg-lg-83": {
   "accent": null,
@@ -2497,31 +2477,31 @@
  },
  "ioi-lg-lg-85": {
   "accent": null,
-  "primary": "#828282"
+  "primary": "#3c3c3c"
  },
  "ioi-lg-lg-89a": {
   "accent": "#fe9582",
   "primary": "#fce236"
  },
  "ioi-lg-lg-89b": {
-  "accent": "#b38439",
+  "accent": "#b7983e",
   "primary": "#e91c2d"
  },
  "ioi-lg-lg-90": {
-  "accent": "#4aa8c4",
-  "primary": "#868586"
+  "accent": "#4cabc8",
+  "primary": "#b5b4b4"
  },
  "ioi-lg-lg-91": {
-  "accent": "#de5768",
-  "primary": "#9d9c9b"
+  "accent": "#dd4053",
+  "primary": "#9e9d9c"
  },
  "ioi-lg-lg-92": {
-  "accent": "#3d3554",
+  "accent": "#3c3553",
   "primary": "#f37020"
  },
  "ioi-lg-lg-93": {
-  "accent": "#392523",
-  "primary": "#3a3805"
+  "accent": "#392623",
+  "primary": "#3a3905"
  },
  "ioi-lg-lg-94-96": {
   "accent": null,
@@ -2532,23 +2512,23 @@
   "primary": "#000000"
  },
  "ioi-lg-lg-at-1": {
-  "accent": "#fcc200",
-  "primary": "#00bdb5"
+  "accent": "#fdc300",
+  "primary": "#00c2ba"
  },
  "ioi-lg-lg-c20b": {
-  "accent": "#860303",
+  "accent": "#870203",
   "primary": "#adeab2"
  },
  "ioi-lg-lg-c30-k": {
   "accent": "#b5986e",
-  "primary": "#061e43"
+  "primary": "#051d43"
  },
  "ioi-lg-lg-c42a-k": {
   "accent": null,
   "primary": "#7f1719"
  },
  "ioi-lg-lg-c43-k": {
-  "accent": "#68573a",
+  "accent": "#69583b",
   "primary": "#131315"
  },
  "ioi-lg-lg-c57-k": {
@@ -2564,16 +2544,16 @@
   "primary": "#8fd300"
  },
  "ioi-lg-lg-k11": {
-  "accent": "#22669c",
-  "primary": "#9cb9ca"
+  "accent": "#fde59b",
+  "primary": "#24669e"
  },
  "ioi-lg-lg-k11a": {
   "accent": null,
-  "primary": "#050609"
+  "primary": "#040509"
  },
  "ioi-lg-lg-k11b": {
-  "accent": null,
-  "primary": "#cfb882"
+  "accent": "#cfb883",
+  "primary": "#040404"
  },
  "ioi-lg-lg-k12": {
   "accent": null,
@@ -2584,31 +2564,31 @@
   "primary": "#030303"
  },
  "ioi-lg-lg-k14": {
-  "accent": "#991e21",
-  "primary": "#cee3be"
+  "accent": "#991f22",
+  "primary": "#cee4be"
  },
  "ioi-lg-lg-k15": {
   "accent": null,
-  "primary": "#43251c"
+  "primary": "#3c1e14"
  },
  "ioi-lg-lg-k16-k19": {
-  "accent": "#da0108",
-  "primary": "#7d7e7e"
+  "accent": "#da0007",
+  "primary": "#737373"
  },
  "ioi-lg-lg-k1a": {
   "accent": null,
-  "primary": "#020202"
+  "primary": "#010101"
  },
  "ioi-lg-lg-k2": {
   "accent": null,
-  "primary": "#b3b3b3"
+  "primary": "#b5b5b5"
  },
  "ioi-lg-lg-k20": {
   "accent": null,
   "primary": "#060606"
  },
  "ioi-lg-lg-k20-k23": {
-  "accent": "#df98e0",
+  "accent": "#de98e0",
   "primary": "#cbb2e4"
  },
  "ioi-lg-lg-k202": {
@@ -2621,23 +2601,23 @@
  },
  "ioi-lg-lg-k205": {
   "accent": null,
-  "primary": "#212b82"
+  "primary": "#202a81"
  },
  "ioi-lg-lg-k207": {
   "accent": null,
-  "primary": "#f7a099"
+  "primary": "#f79f99"
  },
  "ioi-lg-lg-k208": {
   "accent": "#5751a0",
   "primary": "#6c3d97"
  },
  "ioi-lg-lg-k210": {
-  "accent": "#1ee700",
+  "accent": "#1ee800",
   "primary": "#293997"
  },
  "ioi-lg-lg-k211": {
   "accent": "#eb9c9c",
-  "primary": "#9b9b9b"
+  "primary": "#9c9c9c"
  },
  "ioi-lg-lg-k215": {
   "accent": null,
@@ -2645,14 +2625,14 @@
  },
  "ioi-lg-lg-k217": {
   "accent": "#685729",
-  "primary": "#e9252c"
+  "primary": "#e9242c"
  },
  "ioi-lg-lg-k219": {
   "accent": null,
-  "primary": "#39529c"
+  "primary": "#244094"
  },
  "ioi-lg-lg-k220": {
-  "accent": "#2696a2",
+  "accent": "#2695a1",
   "primary": "#6f5da9"
  },
  "ioi-lg-lg-k221": {
@@ -2660,8 +2640,8 @@
   "primary": "#f3ced6"
  },
  "ioi-lg-lg-k222": {
-  "accent": "#9db63c",
-  "primary": "#25864f"
+  "accent": "#b2ca55",
+  "primary": "#258750"
  },
  "ioi-lg-lg-k24": {
   "accent": null,
@@ -2673,11 +2653,11 @@
  },
  "ioi-lg-lg-k30": {
   "accent": null,
-  "primary": "#8f226b"
+  "primary": "#93236e"
  },
  "ioi-lg-lg-k32": {
   "accent": null,
-  "primary": "#15462c"
+  "primary": "#15462b"
  },
  "ioi-lg-lg-k4": {
   "accent": null,
@@ -2685,11 +2665,11 @@
  },
  "ioi-lg-lg-k4a": {
   "accent": null,
-  "primary": "#231f20"
+  "primary": "#241f20"
  },
  "ioi-lg-lg-k5a": {
   "accent": null,
-  "primary": "#212b82"
+  "primary": "#202a81"
  },
  "ioi-lg-lg-k5b": {
   "accent": null,
@@ -2709,27 +2689,27 @@
  },
  "ioi-lg-lg-k7": {
   "accent": null,
-  "primary": "#3a3938"
+  "primary": "#2b2a28"
  },
  "ioi-lg-lg-k8": {
   "accent": null,
-  "primary": "#231a17"
+  "primary": "#231a16"
  },
  "ioi-lg-lg-k9": {
   "accent": null,
   "primary": "#f36422"
  },
  "ioi-lg-lg-k9a": {
-  "accent": "#1ee700",
+  "accent": "#1ee800",
   "primary": "#293997"
  },
  "ioi-lg-lg-k9b": {
   "accent": null,
-  "primary": "#9c0a11"
+  "primary": "#9c0911"
  },
  "ioi-lg-lg9-2": {
   "accent": null,
-  "primary": "#02244e"
+  "primary": "#02244d"
  },
  "ioi-lg-love-maya": {
   "accent": null,
@@ -2737,15 +2717,15 @@
  },
  "ioi-lg-lumi": {
   "accent": null,
-  "primary": "#9b9b9b"
+  "primary": "#9c9c9c"
  },
  "ioi-lg-maison-la-manne": {
-  "accent": "#8a664f",
+  "accent": "#89664f",
   "primary": "#481114"
  },
  "ioi-lg-montigo": {
-  "accent": "#12bdd4",
-  "primary": "#050e42"
+  "accent": "#11bdd4",
+  "primary": "#060f43"
  },
  "ioi-lg-nikumai": {
   "accent": null,
@@ -2755,37 +2735,41 @@
   "accent": null,
   "primary": "#4ebdbb"
  },
+ "ioi-lg-oriental-kopi": {
+  "accent": null,
+  "primary": "#21573d"
+ },
  "ioi-lg-rhapsody": {
   "accent": null,
-  "primary": "#6f6e6e"
+  "primary": "#6d6c6c"
  },
  "ioi-lg-s-wan-jewels": {
   "accent": null,
   "primary": "#020408"
  },
  "ioi-lg-sisters-crispy-popiah": {
-  "accent": "#62b143",
-  "primary": "#e25b21"
+  "accent": "#63b143",
+  "primary": "#e25b20"
  },
  "ioi-lg-skintific": {
   "accent": null,
   "primary": "#00afd8"
  },
  "ioi-lg-tous-les-jours": {
-  "accent": "#dfe182",
-  "primary": "#28673e"
+  "accent": "#e0e182",
+  "primary": "#28673d"
  },
  "ioi-lg-voir": {
   "accent": null,
   "primary": "#231f20"
  },
  "ioi-lg-wow-beauty": {
-  "accent": "#392126",
+  "accent": "#3a2227",
   "primary": "#edc7ca"
  },
  "ioi-lg-ygf-malatang": {
   "accent": null,
-  "primary": "#3a9638"
+  "primary": "#399538"
  },
  "ioi-lg-zus-coffee": {
   "accent": null,

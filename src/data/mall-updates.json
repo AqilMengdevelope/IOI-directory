@@ -1,6 +1,85 @@
 {
  "updates": [
   {
+   "version": 1240,
+   "previousVersion": 1235,
+   "releaseDate": "2026-12-07T11:13:00+08:00",
+   "detectedAt": "2026-12-09T06:28:57.514Z",
+   "changes": [
+    {
+     "type": "new",
+     "name": "Beutea",
+     "unitNumber": "LG-K217",
+     "floor": "LG",
+     "unitId": "ioi-lg-lg-k217-44"
+    },
+    {
+     "type": "new",
+     "name": "Ningji",
+     "unitNumber": "LG-K203",
+     "floor": "3",
+     "unitId": "ioi-3-lg-k203"
+    },
+    {
+     "type": "new",
+     "name": "Oriental Kopi",
+     "unitNumber": null,
+     "floor": "LG",
+     "unitId": "ioi-lg-oriental-kopi"
+    },
+    {
+     "type": "renamed",
+     "name": "Rich Kopitiam",
+     "unitNumber": "LG-39",
+     "floor": "LG",
+     "unitId": "ioi-lg-lg-39",
+     "previousName": "Bhai Jim Jum"
+    },
+    {
+     "type": "closed",
+     "name": "Calvin Klein",
+     "unitNumber": "G-236",
+     "floor": "G",
+     "unitId": null
+    },
+    {
+     "type": "closed",
+     "name": "Foot Locker",
+     "unitNumber": "G-237",
+     "floor": "G",
+     "unitId": null
+    },
+    {
+     "type": "closed",
+     "name": "HLA Concept Store",
+     "unitNumber": "G20-2",
+     "floor": "G",
+     "unitId": null
+    },
+    {
+     "type": "closed",
+     "name": "JD Sports",
+     "unitNumber": "G-239A",
+     "floor": "G",
+     "unitId": null
+    },
+    {
+     "type": "closed",
+     "name": "Lacoste",
+     "unitNumber": null,
+     "floor": null,
+     "unitId": null
+    },
+    {
+     "type": "closed",
+     "name": "Optometris Anggun",
+     "unitNumber": "G-238",
+     "floor": "G",
+     "unitId": null
+    }
+   ]
+  },
+  {
    "version": 1235,
    "previousVersion": 1232,
    "releaseDate": "2026-12-03T15:33:00+08:00",
