@@ -1,6 +1,6 @@
 {
- "version": 1235,
- "releaseDate": "2026-12-03T15:33:00+08:00",
+ "version": 1243,
+ "releaseDate": "2026-12-15T18:48:00+08:00",
  "hours": {
   "sunday": {
    "from": "10:00",
@@ -32,6 +32,24 @@
   }
  },
  "offers": [
+  {
+   "id": "6b226c03535105b16be003e6",
+   "title": "SOUPER TANG CNY PROPERITY DEALS!",
+   "description": "Celebrate Chinese New Year with delicious delights and festive savings at Souper Tang IOI City Mall!\n\nF&B: Enjoy RM30 OFF with a minimum spend of RM300.\n\nRetail: Enjoy RM20 OFF with a minimum spend of RM200.\n\nGather your loved ones, indulge in wholesome goodness and welcome a prosperous new year with extra savings!",
+   "startsAt": "2026-12-17T08:30:00+08:00",
+   "endsAt": "2027-02-28T23:00:00+08:00",
+   "image": {
+    "src": "/ioi/whats-on/5623e63d-4f0b-457c-a7c4-27ec711b63f7.jpg",
+    "w": 720,
+    "h": 720
+   },
+   "shops": [
+    {
+     "floor": "1",
+     "unitId": "ioi-1-l1-235"
+    }
+   ]
+  },
   {
    "id": "6a312bbc5351054b1d201687",
    "title": "A SWEET BIRTHDAY INDULGENCE AWAITS AT BEARD PAPA'S",
